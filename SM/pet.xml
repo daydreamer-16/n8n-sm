@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/205115/il-freine-en-voyant-un-chiot-abandonne-sur-la-route-a-quelques-metres-de-la-lattend-une-boite-remplie-de-surprises-video</loc>
+  <lastmod>2026-11-29T17:18:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-11-29T17:18:00+01:00</news:publication_date>
+    <news:title>Il freine en voyant un chiot abandonné sur la route : à quelques mètres de là, une boîte remplie de surprises l'attend</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/boite-en-carton-abandonnee-6b000450d4f1f.jpg</image:loc>
+    <image:caption>Boîte en carton abandonnée&amp;nbsp;</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205107/une-chatte-errante-perd-son-meilleur-ami-un-coup-du-destin-va-lui-permettre-de-retrouver-la-joie-de-vivre</loc>
+  <lastmod>2026-11-29T14:46:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-11-29T14:46:00+01:00</news:publication_date>
+    <news:title>Une chatte errante perd son meilleur ami : un coup du destin va lui permettre de retrouver la joie de vivre </news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chatte-a-la-rue-6afec7f354507.png</image:loc>
+    <image:caption>Une petite chatte a été sauvée de la rue&amp;nbsp;</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/205105/le-comportement-de-ce-chat-est-juge-agressif-au-refuge-pourtant-il-nattend-quune-seule-chose-video</loc>
   <lastmod>2026-11-29T11:41:00+01:00</lastmod>
   <news:news>
@@ -111,33 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chien-dans-concession-automobile-6afd6e5a9c583.jpg</image:loc>
     <image:caption>Chien dans concession automobile&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205057/ce-chaton-abandonne-sur-un-terrain-desert-miaule-pendant-1-mois-non-stop-jusqua-ce-que-ses-futurs-humains-apparaissent</loc>
-  <lastmod>2026-11-27T18:21:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-11-27T18:21:00+01:00</news:publication_date>
-    <news:title>Ce chaton abandonné sur un terrain miaule non stop pendant 1 mois jusqu'à ce que ses futurs humains apparaissent </news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/le-chaton-ellie-6afd655c27b43.jpg</image:loc>
-    <image:caption>Le chaton Ellie&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205015/un-refuge-decouvre-une-cage-pleine-de-chiots-le-mot-colle-dessus-serre-le-coeur</loc>
-  <lastmod>2026-11-27T16:32:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-11-27T16:32:00+01:00</news:publication_date>
-    <news:title>Un refuge découvre une cage pleine de chiots : le mot collé dessus serre le cœur</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/6afc582383f56-6afc582383fd8.jpg</image:loc>
-    <image:caption>Un refuge découvre une cage pleine de chiots : le mot collé dessus serre le cœur</image:caption>
   </image:image>
 </data>
