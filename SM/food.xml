@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://www.lateliergourmand.fr/itineraire-oleron-trois-jours-par-secteur/</loc>
+  <lastmod>2026-11-30T07:40:00+00:00</lastmod>
+  <image:image>
+    <image:loc>https://www.lateliergourmand.fr/wp-content/uploads/2026/11/infographie-itineraire-oleron-trois-jours-par-secteur.webp</image:loc>
+  </image:image>
   <loc>https://gourmetbag.fr/ranger-lames-cuisine-eviter-accidents-maison/</loc>
   <lastmod>2026-11-29T10:39:01+00:00</lastmod>
   <loc>https://www.st-claire.eu/travers-porc-four-fondants-laques-methodes-temperatures</loc>
@@ -30,9 +35,4 @@
   <lastmod>2026-11-27T07:21:10+00:00</lastmod>
   <loc>https://gourmetbag.fr/fromage-mont/</loc>
   <lastmod>2026-11-26T07:24:26+00:00</lastmod>
-  <loc>https://www.lateliergourmand.fr/recette-blanquette-veau-ancienne-viande-fondante-sauce-lisse/</loc>
-  <lastmod>2026-11-26T07:20:00+00:00</lastmod>
-  <image:image>
-    <image:loc>https://www.lateliergourmand.fr/wp-content/uploads/2026/11/infographie-recette-blanquette-veau-ancienne-viande-fondante-sauce-lisse.webp</image:loc>
-  </image:image>
 </data>
