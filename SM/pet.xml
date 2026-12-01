@@ -1,5 +1,47 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/205116/une-famille-suit-une-chienne-sur-5-km-de-randonnee-elle-les-mene-a-un-endroit-splendide</loc>
+  <lastmod>2026-12-01T18:05:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-01T18:05:00+01:00</news:publication_date>
+    <news:title>Une famille suit une chienne sur 5 km de randonnée : elle les mène à un endroit splendide</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-en-pleine-randonnee-6b000626f13b0.jpg</image:loc>
+    <image:caption>un chien en pleine randonnée</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205122/une-chatte-errante-sinstalle-sur-le-porsche-dune-maison-lanimal-est-determine-a-trouver-une-famille</loc>
+  <lastmod>2026-12-01T15:46:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-01T15:46:00+01:00</news:publication_date>
+    <news:title>Une chatte errante s’installe sur le porsche d’une maison : l’animal est déterminé à trouver une famille </news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chat-gris-qui-recherche-une-maison-6b00267364b5f.png</image:loc>
+    <image:caption>Chat gris qui recherche une maison</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205119/une-petite-fille-de-7-ans-na-jamais-oublie-sa-rencontre-au-refuge-sa-maman-lui-reserve-une-incroyable-surprise-video</loc>
+  <lastmod>2026-12-01T13:12:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-01T13:12:00+01:00</news:publication_date>
+    <news:title>Une petite fille de 7 ans n'a jamais oublié sa rencontre au refuge : sa maman lui réserve une incroyable surprise (vidéo) </news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/sage-la-petite-fille-6b0012be40830.jpg</image:loc>
+    <image:caption>Sage la petite fille&amp;nbsp;</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/205117/apres-treize-annees-de-fidelite-ce-husky-est-abandonne-pour-une-raison-revoltante</loc>
   <lastmod>2026-12-01T09:55:00+01:00</lastmod>
   <news:news>
@@ -97,47 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/une-voiture-pleine-de-chats-garee-devant-un-refuge-6afef6d861fdc.jpg</image:loc>
     <image:caption>Une voiture pleine de chats garée devant un refuge</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205106/il-croise-une-inconnue-dans-son-immeuble-et-fait-un-geste-quil-naurait-jamais-cru-possible-video</loc>
-  <lastmod>2026-11-30T11:59:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-11-30T11:59:00+01:00</news:publication_date>
-    <news:title>Il croise une inconnue dans son immeuble et fait un geste qu'il n'aurait jamais cru possible</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/couloir-d-immeuble-6afec85f23143.jpg</image:loc>
-    <image:caption>Couloir d'immeuble</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205112/un-chien-et-un-chat-amputes-dune-patte-se-lient-damitie-et-sont-adoptes-ensemble</loc>
-  <lastmod>2026-11-30T10:03:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-11-30T10:03:00+01:00</news:publication_date>
-    <news:title>Un chien et un chat amputés d’une patte se lient d’amitié et sont adoptés ensemble</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chat-et-chien-amputes-6aff02f4794e1.png</image:loc>
-    <image:caption>chat et chien amputés</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205121/un-passionne-doiseaux-entend-de-petits-cris-et-decouvre-un-sac-de-croquettes-rempli-de-chiots-dans-la-riviere</loc>
-  <lastmod>2026-11-30T07:31:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-11-30T07:31:00+01:00</news:publication_date>
-    <news:title>Un passionné d’oiseaux entend de petits cris et découvre un sac de croquettes rempli de chiots dans la rivière</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/6b001f523099f-6b001f52309d1.jpg</image:loc>
-    <image:caption>des chiots trouvés dans un sac de croquettes</image:caption>
   </image:image>
 </data>
