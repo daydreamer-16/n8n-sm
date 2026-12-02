@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://www.jvoiture.fr/assurance-au-tiers-ou-tous-risques-quelle-formule-choisir-pour-payer-moins-cher/</loc>
+  <lastmod>2026-12-02T07:58:19+00:00</lastmod>
+  <image:image>
+    <image:loc>https://www.jvoiture.fr/wp-content/uploads/assurance-au-tiers-ou-tous-risques-quelle-formule-choisir-pour-payer-moins-cher-scaled.jpg</image:loc>
+  </image:image>
   <loc>https://www.roadstr.fr/blog/articles/filtre-a-huile-encrasse-le-signe-discret-dune-usure-moteur-acceleree/</loc>
   <lastmod>2026-12-01T16:28:09+01:00</lastmod>
   <image:image>
@@ -72,11 +77,5 @@
     <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/308-GTB.webp</image:loc>
     <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/365-GTC4.webp</image:loc>
     <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/400.webp</image:loc>
-  </image:image>
-  <loc>https://www.planete-auto.fr/pourquoi-la-citadine-polyvalente-est-la-voiture-la-mieux-adaptee-aux-jeunes-conducteurs/</loc>
-  <lastmod>2026-11-18T14:05:18+00:00</lastmod>
-  <image:image>
-    <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/Femme-dans-sa-citadine.webp</image:loc>
-    <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/jeune-conductrice-achat-voiture.webp</image:loc>
   </image:image>
 </data>
