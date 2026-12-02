@@ -1,5 +1,47 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/205216/un-couple-remarque-une-boite-en-carton-pres-dun-ancien-hopital-et-y-decouvre-deux-bebes</loc>
+  <lastmod>2026-12-02T17:22:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-02T17:22:00+01:00</news:publication_date>
+    <news:title>Un couple remarque une boîte en carton près d'un ancien hôpital et y découvre deux bébés</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-carton-abandonne-dans-une-allee-6b04062d5a95c.jpg</image:loc>
+    <image:caption>un carton abandonné dans une allée</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205201/personne-ne-souhaite-adopter-ce-chat-il-change-dobjectif-et-devient-la-star-du-refuge-video</loc>
+  <lastmod>2026-12-02T14:48:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-02T14:48:00+01:00</news:publication_date>
+    <news:title>Personne ne souhaite adopter ce chat : il change d'objectif et devient la star du refuge </news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/cilantro-la-chatte-6b04009d7bc22.jpg</image:loc>
+    <image:caption>Cilantro la chatte&amp;nbsp;</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205224/le-chien-de-gene-hackman-a-ete-adopte-par-un-celebre-couple-dhollywood</loc>
+  <lastmod>2026-12-02T12:46:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-02T12:46:00+01:00</news:publication_date>
+    <news:title>Le chien de Gene Hackman a été adopté par un célèbre couple d’Hollywood</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/gene-hackman-et-son-epouse-6b041e8aab019.png</image:loc>
+    <image:caption>Gene Hackman et son épouse</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/205215/des-enfants-jouent-au-baton-avec-un-chien-sur-une-plage-le-jeu-se-termine-par-un-sauvetage-en-pleine-mer</loc>
   <lastmod>2026-12-02T10:13:00+01:00</lastmod>
   <news:news>
@@ -97,47 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/sage-la-petite-fille-6b0012be40830.jpg</image:loc>
     <image:caption>Sage la petite fille&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205117/apres-treize-annees-de-fidelite-ce-husky-est-abandonne-pour-une-raison-revoltante</loc>
-  <lastmod>2026-12-01T09:55:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-01T09:55:00+01:00</news:publication_date>
-    <news:title>Après treize années de fidélité, ce Husky est abandonné pour une raison révoltante</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/anggun-la-chienne-6b000bf7ad1d7.jpg</image:loc>
-    <image:caption>Anggun la chienne</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205118/une-chienne-agee-dort-des-jours-sur-une-serviette-apres-le-depart-de-sa-famille</loc>
-  <lastmod>2026-12-01T07:17:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-01T07:17:00+01:00</news:publication_date>
-    <news:title>Une chienne âgée dort des jours sur une serviette après le départ de sa famille</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/une-chienne-agee-abandonnee-6b001022e9a40.jpg</image:loc>
-    <image:caption>Une chienne âgée abandonnée</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205397/vers-des-amendes-allant-jusqua-300-euros-pour-les-proprietaires-qui-ne-nettoient-pas-lurine-de-leur-chien</loc>
-  <lastmod>2026-11-30T20:03:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-11-30T20:03:00+01:00</news:publication_date>
-    <news:title>Vers des amendes allant jusqu’à 300 euros pour les propriétaires qui ne nettoient pas l’urine de leur chien ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chien-pipi-contre-un-arbre-6b083717a7958.png</image:loc>
-    <image:caption>Chien pipi contre un arbre</image:caption>
   </image:image>
 </data>
