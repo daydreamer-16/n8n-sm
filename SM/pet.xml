@@ -1,5 +1,61 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/205215/des-enfants-jouent-au-baton-avec-un-chien-sur-une-plage-le-jeu-se-termine-par-un-sauvetage-en-pleine-mer</loc>
+  <lastmod>2026-12-02T10:13:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-02T10:13:00+01:00</news:publication_date>
+    <news:title>Des enfants jouent au bâton avec un chien sur une plage : le jeu se termine par un sauvetage en pleine mer</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-sur-la-plage-6b0404c2513e5.jpg</image:loc>
+    <image:caption>un chien sur la plage</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205223/maladie-dalzheimer-avoir-un-chien-reduirait-les-risques-de-demence-selon-une-etude</loc>
+  <lastmod>2026-12-02T07:14:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-02T07:14:00+01:00</news:publication_date>
+    <news:title>Maladie d’Alzheimer : avoir un chien réduirait les risques de démence, selon une étude</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/vieux-monsieur-et-son-chien-6b040d5dca9b7.png</image:loc>
+    <image:caption>Vieux monsieur et son chien</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
+  <lastmod>2026-12-02T07:02:16+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
+    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
+    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
+  <lastmod>2026-12-02T07:02:15+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
+    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
+    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/205116/une-famille-suit-une-chienne-sur-5-km-de-randonnee-elle-les-mene-a-un-endroit-splendide</loc>
   <lastmod>2026-12-01T18:05:00+01:00</lastmod>
   <news:news>
@@ -70,34 +126,6 @@
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/une-chienne-agee-abandonnee-6b001022e9a40.jpg</image:loc>
     <image:caption>Une chienne âgée abandonnée</image:caption>
   </image:image>
-  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
-  <lastmod>2026-12-01T07:01:59+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
-    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
-    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
-  <lastmod>2026-12-01T07:01:58+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
-    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
-    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
-  </image:image>
   <loc>https://wamiz.com/actu/205397/vers-des-amendes-allant-jusqua-300-euros-pour-les-proprietaires-qui-ne-nettoient-pas-lurine-de-leur-chien</loc>
   <lastmod>2026-11-30T20:03:00+01:00</lastmod>
   <news:news>
@@ -111,33 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chien-pipi-contre-un-arbre-6b083717a7958.png</image:loc>
     <image:caption>Chien pipi contre un arbre</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205108/ce-chien-traverse-leurope-pour-rejoindre-sa-famille-trois-jours-plus-tard-le-pire-se-produit</loc>
-  <lastmod>2026-11-30T17:04:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-11-30T17:04:00+01:00</news:publication_date>
-    <news:title>Ce chien traverse l’Europe pour rejoindre sa famille : trois jours plus tard, le pire se produit </news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/tamina-la-chienne-6afed02f8aeca.jpg</image:loc>
-    <image:caption>Tamina la chienne&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205110/ils-ouvrent-la-portiere-dune-voiture-garee-devant-le-refuge-et-decouvrent-76-paires-dyeux</loc>
-  <lastmod>2026-11-30T14:45:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-11-30T14:45:00+01:00</news:publication_date>
-    <news:title>Ils ouvrent la portière d'une voiture garée devant le refuge et découvrent 76 paires d'yeux</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/une-voiture-pleine-de-chats-garee-devant-un-refuge-6afef6d861fdc.jpg</image:loc>
-    <image:caption>Une voiture pleine de chats garée devant un refuge</image:caption>
   </image:image>
 </data>
