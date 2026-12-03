@@ -1,5 +1,61 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/205244/une-femme-entend-pleurer-depuis-son-jacuzzi-et-sauve-un-chaton-coince-dans-des-buissons</loc>
+  <lastmod>2026-12-03T11:48:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-03T11:48:00+01:00</news:publication_date>
+    <news:title>Une femme entend pleurer depuis son jacuzzi et sauve un chaton coincé dans des buissons</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chat-cache-dans-la-foret-6b043e31d58aa.jpg</image:loc>
+    <image:caption>Un chat caché dans la forêt</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205214/quatre-chatons-sinvitent-dans-une-maison-sans-prevenir-un-an-plus-tard-ils-ne-sont-jamais-vraiment-repartis-video</loc>
+  <lastmod>2026-12-03T09:36:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-03T09:36:00+01:00</news:publication_date>
+    <news:title>Quatre chatons s'invitent dans une maison sans prévenir : un an plus tard, ils ne sont jamais vraiment repartis</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/quatre-chatons-6b04054630554.jpg</image:loc>
+    <image:caption>Quatre chatons&amp;nbsp;</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
+  <lastmod>2026-12-03T07:02:26+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
+    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
+    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
+  <lastmod>2026-12-03T07:02:26+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
+    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
+    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/205216/un-couple-remarque-une-boite-en-carton-pres-dun-ancien-hopital-et-y-decouvre-deux-bebes</loc>
   <lastmod>2026-12-02T17:22:00+01:00</lastmod>
   <news:news>
@@ -70,34 +126,6 @@
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/vieux-monsieur-et-son-chien-6b040d5dca9b7.png</image:loc>
     <image:caption>Vieux monsieur et son chien</image:caption>
   </image:image>
-  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
-  <lastmod>2026-12-02T07:02:16+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
-    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
-    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
-  <lastmod>2026-12-02T07:02:15+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
-    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
-    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
-  </image:image>
   <loc>https://wamiz.com/actu/205116/une-famille-suit-une-chienne-sur-5-km-de-randonnee-elle-les-mene-a-un-endroit-splendide</loc>
   <lastmod>2026-12-01T18:05:00+01:00</lastmod>
   <news:news>
@@ -111,33 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-en-pleine-randonnee-6b000626f13b0.jpg</image:loc>
     <image:caption>un chien en pleine randonnée</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205122/une-chatte-errante-sinstalle-sur-le-porsche-dune-maison-lanimal-est-determine-a-trouver-une-famille</loc>
-  <lastmod>2026-12-01T15:46:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-01T15:46:00+01:00</news:publication_date>
-    <news:title>Une chatte errante s’installe sur le porsche d’une maison : l’animal est déterminé à trouver une famille </news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chat-gris-qui-recherche-une-maison-6b00267364b5f.png</image:loc>
-    <image:caption>Chat gris qui recherche une maison</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205119/une-petite-fille-de-7-ans-na-jamais-oublie-sa-rencontre-au-refuge-sa-maman-lui-reserve-une-incroyable-surprise-video</loc>
-  <lastmod>2026-12-01T13:12:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-01T13:12:00+01:00</news:publication_date>
-    <news:title>Une petite fille de 7 ans n'a jamais oublié sa rencontre au refuge : sa maman lui réserve une incroyable surprise (vidéo) </news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/sage-la-petite-fille-6b0012be40830.jpg</image:loc>
-    <image:caption>Sage la petite fille&amp;nbsp;</image:caption>
   </image:image>
 </data>
