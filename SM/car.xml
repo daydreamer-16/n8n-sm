@@ -1,11 +1,25 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://www.jvoiture.fr/voiture-3-places-devant-criteres/</loc>
+  <lastmod>2026-12-04T10:20:17+00:00</lastmod>
+  <image:image>
+    <image:loc>https://www.jvoiture.fr/wp-content/uploads/fourgon-blanc-gare-dans-une-rue-calme-en-fin-de-journee-1-scaled.webp</image:loc>
+    <image:loc>https://www.jvoiture.fr/wp-content/uploads/banquette-avant-dun-fourgon-avec-trois-places-cote-a-cote-2-scaled.webp</image:loc>
+    <image:loc>https://www.jvoiture.fr/wp-content/uploads/place-centrale-dune-banquette-avant-avec-ceinture-et-planche-3-scaled.webp</image:loc>
+  </image:image>
   <loc>https://www.auto-mechanic-info.com/pile-clio-4-modele-changer-carte/</loc>
   <lastmod>2026-12-03T04:03:10+00:00</lastmod>
   <image:image>
     <image:loc>https://www.auto-mechanic-info.com/wp-content/uploads/carte-renault-de-clio-4-posee-a-cote-dune-pile-bouton-1-scaled.webp</image:loc>
     <image:loc>https://www.auto-mechanic-info.com/wp-content/uploads/carte-renault-ouverte-avec-sa-pile-bouton-retiree-2-scaled.webp</image:loc>
     <image:loc>https://www.auto-mechanic-info.com/wp-content/uploads/habitacle-de-clio-4-avec-le-lecteur-de-carte-pres-du-tableau-3-scaled.webp</image:loc>
+  </image:image>
+  <loc>https://www.auto-moto-pneu.net/comment-fonctionne-scooter-auto-equilibre/</loc>
+  <lastmod>2026-12-03T04:03:07+00:00</lastmod>
+  <image:image>
+    <image:loc>https://www.auto-moto-pneu.net/wp-content/uploads/personne-en-equilibre-sur-un-hoverboard-sur-un-chemin-goudro-1-scaled.webp</image:loc>
+    <image:loc>https://www.auto-moto-pneu.net/wp-content/uploads/plateforme-dhoverboard-ouverte-montrant-la-carte-electroniqu-2-scaled.webp</image:loc>
+    <image:loc>https://www.auto-moto-pneu.net/wp-content/uploads/hoverboard-gyropode-et-monoroue-electriques-alignes-cote-a-c-3-scaled.webp</image:loc>
   </image:image>
   <loc>https://www.etoilecollections.fr/fiabilite-bmw-x5-45e/</loc>
   <lastmod>2026-12-02T18:42:44+00:00</lastmod>
@@ -17,18 +31,17 @@
   <image:image>
     <image:loc>https://www.etoilecollections.fr/wp-content/uploads/2026/12/Véhicule-ancien.jpg</image:loc>
   </image:image>
-  <loc>https://www.planete-auto.fr/assurance-auto-resiliee-pour-impaye-regulariser-sa-dette-retrouver-un-contrat-et-payer-moins/</loc>
-  <lastmod>2026-12-03T10:57:55+00:00</lastmod>
-  <image:image>
-    <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/12/Proteger-sa-voiture-avec-une-assurance-auto.webp</image:loc>
-    <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/12/Policier-qui-fait-le-controle-dun-vehicule.webp</image:loc>
-  </image:image>
   <loc>https://www.etoilecollections.fr/les-voitures-hybrides-rechargeables-pour-des-trajets-flexibles/</loc>
   <lastmod>2026-12-02T17:08:40+00:00</lastmod>
   <image:image>
     <image:loc>https://www.etoilecollections.fr/wp-content/uploads/2026/12/Le-principe-de-la-motorisation-hybride-rechargeable.jpg</image:loc>
     <image:loc>https://www.etoilecollections.fr/wp-content/uploads/2026/12/Identifiez-le-véhicule-hybride-rechargeable-adapté-à-votre-usage.jpg</image:loc>
     <image:loc>https://www.etoilecollections.fr/wp-content/uploads/2026/12/Les-voitures-hybrides-rechargeables-pour-des-trajets-flexibles.jpg</image:loc>
+  </image:image>
+  <loc>https://www.jvoiture.fr/assurance-au-tiers-ou-tous-risques-quelle-formule-choisir-pour-payer-moins-cher/</loc>
+  <lastmod>2026-12-02T07:58:19+00:00</lastmod>
+  <image:image>
+    <image:loc>https://www.jvoiture.fr/wp-content/uploads/assurance-au-tiers-ou-tous-risques-quelle-formule-choisir-pour-payer-moins-cher-scaled.jpg</image:loc>
   </image:image>
   <loc>https://www.roadstr.fr/blog/articles/filtre-a-huile-encrasse-le-signe-discret-dune-usure-moteur-acceleree/</loc>
   <lastmod>2026-12-01T16:28:09+01:00</lastmod>
@@ -37,41 +50,16 @@
     <image:loc>https://www.roadstr.fr/blog/wp-content/uploads/2026/12/picture-filtre-a-huile-encrasse-le-signe-discret-d-une-usure-moteur-acceleree.jpg</image:loc>
     <image:loc>https://www.roadstr.fr/blog/wp-content/uploads/2026/12/acceleree-encrasse-discret-moteur.jpg</image:loc>
   </image:image>
-  <loc>https://www.planete-auto.fr/les-ferrari-des-annees-90/</loc>
-  <lastmod>2026-11-30T10:07:09+00:00</lastmod>
+  <loc>https://www.auto-mechanic-info.com/moteur-5008-peugeot-a-quel-kilometrage-faut-il-commencer-a-sinquieter/</loc>
+  <lastmod>2026-12-01T13:07:45+00:00</lastmod>
   <image:image>
-    <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/ferrari-annee-90-550-Maranello.webp</image:loc>
-    <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/Ferrari-F355.webp</image:loc>
-    <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/360-Modena.webp</image:loc>
-    <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/512-TR.webp</image:loc>
-    <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/456-GT.webp</image:loc>
-    <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/550-Maranello.webp</image:loc>
-    <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/ferrari-F50.webp</image:loc>
+    <image:loc>https://www.auto-mechanic-info.com/wp-content/uploads/mecanicien-moteur-peugeot-5008-atelier-fr-scaled.webp</image:loc>
+    <image:loc>https://www.auto-mechanic-info.com/wp-content/uploads/verification-huile-moteur-peugeot-5008-kilometrage-fr-scaled.webp</image:loc>
   </image:image>
-  <loc>https://www.planete-auto.fr/comment-ajouter-carplay-a-une-voiture-ancienne-sans-changer-de-vehicule/</loc>
-  <lastmod>2026-11-28T21:34:48+00:00</lastmod>
+  <loc>https://www.jvoiture.fr/top-10-des-meilleurs-concessionnaires-automobiles-en-essonne/</loc>
+  <lastmod>2026-12-01T12:56:09+00:00</lastmod>
   <image:image>
-    <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/Demarrage-de-CarPlay-dans-un-telephone-utilise-dans-un-vehicule.webp</image:loc>
-    <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/Femme-a-linterieur-dune-voiture.webp</image:loc>
-    <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/Personne-utilisant-CarPlay-dans-une-voiture.webp</image:loc>
-  </image:image>
-  <loc>https://www.roadstr.fr/blog/articles/alcool-au-volant-en-voiture-de-location-sanctions-assurance-et-consequences-pour-le-conducteur/</loc>
-  <lastmod>2026-11-27T21:31:35+01:00</lastmod>
-  <image:image>
-    <image:loc>https://www.roadstr.fr/blog/wp-content/uploads/2026/11/alcool-volant-seuils-sanctions-2026-1024x683.png</image:loc>
-    <image:loc>https://www.roadstr.fr/blog/wp-content/uploads/2026/11/alcool-volant-seuils-sanctions-2026.png</image:loc>
-  </image:image>
-  <loc>https://www.planete-auto.fr/les-ferrari-des-annees-80/</loc>
-  <lastmod>2026-11-25T23:17:28+00:00</lastmod>
-  <image:image>
-    <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/ferrari-annee-80.webp</image:loc>
-    <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/ferrari-Quattrovalvole.webp</image:loc>
-    <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/Ferrari-208-GTB-Turbo.webp</image:loc>
-    <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/ferrari-328-GTB.webp</image:loc>
-    <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/348-TB.webp</image:loc>
-    <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/Mondial-.webp</image:loc>
-    <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/412.webp</image:loc>
-    <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/288-GTO.webp</image:loc>
-    <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/11/F40.webp</image:loc>
+    <image:loc>https://www.jvoiture.fr/wp-content/uploads/concessionnaire-automobile-essonne-showroom-interieur-fr-scaled.webp</image:loc>
+    <image:loc>https://www.jvoiture.fr/wp-content/uploads/concessionnaire-automobile-essonne-parking-exterieur-fr-scaled.webp</image:loc>
   </image:image>
 </data>
