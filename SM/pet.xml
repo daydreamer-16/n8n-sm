@@ -1,5 +1,75 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/205281/plus-de-30-animaux-secourus-dans-le-cadre-dune-enquete-pour-negligence</loc>
+  <lastmod>2026-12-04T11:43:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-04T11:43:00+01:00</news:publication_date>
+    <news:title>Plus de 30 animaux secourus dans le cadre d’une enquête pour négligence</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chatons-6b055bdf8dfc6.png</image:loc>
+    <image:caption>Des chatons ont été sauvés d'une maison&amp;nbsp;</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205283/ce-toutou-invente-une-tradition-de-noel-un-poil-mouvementee-sa-famille-fait-le-meme-voeu-a-chaque-fois-video</loc>
+  <lastmod>2026-12-04T09:34:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-04T09:34:00+01:00</news:publication_date>
+    <news:title>Ce toutou invente une tradition de Noël un poil mouvementée : sa famille fait le même vœu à chaque fois (vidéo) </news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/labrador-et-sapin-de-noel-6b05677c2ee91.jpg</image:loc>
+    <image:caption>Labrador et sapin de Noël</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
+  <lastmod>2026-12-04T07:01:55+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
+    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
+    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
+  <lastmod>2026-12-04T07:01:55+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
+    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
+    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205280/la-police-trouve-un-chiot-de-5-semaines-dans-un-sac-poubelle-et-remonte-jusqua-sa-famille</loc>
+  <lastmod>2026-12-04T06:53:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-04T06:53:00+01:00</news:publication_date>
+    <news:title>La police trouve un chiot de 5 semaines dans un sac poubelle et remonte jusqu’à sa famille</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chiot-jete-dans-une-poubelle-6b0551d2a5f3d.jpg</image:loc>
+    <image:caption>Un chiot jeté dans une poubelle</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/205282/ce-teckel-de-19-ans-doit-etre-euthanasie-les-sauveteurs-ont-une-nouvelle-proposition-pour-lui-video</loc>
   <lastmod>2026-12-03T18:04:00+01:00</lastmod>
   <news:news>
@@ -69,75 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chat-cache-dans-la-foret-6b043e31d58aa.jpg</image:loc>
     <image:caption>Un chat caché dans la forêt</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205214/quatre-chatons-sinvitent-dans-une-maison-sans-prevenir-un-an-plus-tard-ils-ne-sont-jamais-vraiment-repartis-video</loc>
-  <lastmod>2026-12-03T09:36:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-03T09:36:00+01:00</news:publication_date>
-    <news:title>Quatre chatons s'invitent dans une maison sans prévenir : un an plus tard, ils ne sont jamais vraiment repartis</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/quatre-chatons-6b04054630554.jpg</image:loc>
-    <image:caption>Quatre chatons&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
-  <lastmod>2026-12-03T07:02:26+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
-    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
-    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
-  <lastmod>2026-12-03T07:02:26+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
-    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
-    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205216/un-couple-remarque-une-boite-en-carton-pres-dun-ancien-hopital-et-y-decouvre-deux-bebes</loc>
-  <lastmod>2026-12-02T17:22:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-02T17:22:00+01:00</news:publication_date>
-    <news:title>Un couple remarque une boîte en carton près d'un ancien hôpital et y découvre deux bébés</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-carton-abandonne-dans-une-allee-6b04062d5a95c.jpg</image:loc>
-    <image:caption>un carton abandonné dans une allée</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205201/personne-ne-souhaite-adopter-ce-chat-il-change-dobjectif-et-devient-la-star-du-refuge-video</loc>
-  <lastmod>2026-12-02T14:48:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-02T14:48:00+01:00</news:publication_date>
-    <news:title>Personne ne souhaite adopter ce chat : il change d'objectif et devient la star du refuge </news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/cilantro-la-chatte-6b04009d7bc22.jpg</image:loc>
-    <image:caption>Cilantro la chatte&amp;nbsp;</image:caption>
   </image:image>
 </data>
