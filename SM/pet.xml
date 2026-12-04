@@ -1,5 +1,47 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/205309/il-a-perdu-12-kilos-en-quatre-mois-un-chien-attache-a-un-poteau-retrouve-enfin-lespoir</loc>
+  <lastmod>2026-12-04T16:55:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-04T16:55:00+01:00</news:publication_date>
+    <news:title>Il a perdu 12 kilos en quatre mois : un chien attaché à un poteau retrouve enfin l'espoir</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-dans-un-panier-6b06a6d5ccad8.jpg</image:loc>
+    <image:caption>un chien dans un panier</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205284/il-demande-sa-petite-amie-en-mariage-son-chien-intervient-et-rien-ne-se-passe-comme-prevu</loc>
+  <lastmod>2026-12-04T14:26:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-04T14:26:00+01:00</news:publication_date>
+    <news:title> Il demande sa petite amie en mariage : son chien intervient et rien ne se passe comme prévu </news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/demande-en-mariage-6b056a16232ec.png</image:loc>
+    <image:caption>Demande en mariage</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205700/relais-durgence-garde-animale-une-prise-en-charge-durgence-et-sans-frais-pour-votre-chien-ou-chat</loc>
+  <lastmod>2026-12-04T14:18:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-04T14:18:00+01:00</news:publication_date>
+    <news:title>Relais d’Urgence Garde Animale : une prise en charge d’urgence et sans frais pour votre chien ou chat </news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/relais-d-urgence-garde-animale-6b116cd8cd4f1.jpg</image:loc>
+    <image:caption>Relais d'urgence garde animale</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/205281/plus-de-30-animaux-secourus-dans-le-cadre-dune-enquete-pour-negligence</loc>
   <lastmod>2026-12-04T11:43:00+01:00</lastmod>
   <news:news>
@@ -97,47 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/une-famille-de-chiens-abandonnes-6b05516aaef6e.jpg</image:loc>
     <image:caption>Une famille de chiens abandonnés&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205698/5-signes-pour-savoir-si-votre-chat-est-deshydrate</loc>
-  <lastmod>2026-12-03T14:07:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-03T14:07:00+01:00</news:publication_date>
-    <news:title>5 signes pour savoir si votre chat est déshydraté</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chat-en-train-de-boire-6b114727e18bb.jpg</image:loc>
-    <image:caption>un chat en train de boire</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205270/deux-chiens-sont-abandonnes-en-plein-milieu-de-la-nuit-le-mot-laisse-par-terre-brise-le-coeur-des-sauveteurs-video</loc>
-  <lastmod>2026-12-03T13:06:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-03T13:06:00+01:00</news:publication_date>
-    <news:title>Deux chiens sont abandonnés en plein milieu de la nuit : le mot laissé par terre brise le cœur des sauveteurs</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/deux-chiens-abandonnes-6b04663e950a9.jpg</image:loc>
-    <image:caption>Deux chiens abandonnés&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205244/une-femme-entend-pleurer-depuis-son-jacuzzi-et-sauve-un-chaton-coince-dans-des-buissons</loc>
-  <lastmod>2026-12-03T11:48:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-03T11:48:00+01:00</news:publication_date>
-    <news:title>Une femme entend pleurer depuis son jacuzzi et sauve un chaton coincé dans des buissons</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chat-cache-dans-la-foret-6b043e31d58aa.jpg</image:loc>
-    <image:caption>Un chat caché dans la forêt</image:caption>
   </image:image>
 </data>
