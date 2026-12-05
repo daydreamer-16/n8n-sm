@@ -1,5 +1,61 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/205311/un-minuscule-yorkshire-voit-un-ours-noir-dans-le-jardin-sa-reaction-laisse-ses-maitres-muets</loc>
+  <lastmod>2026-12-05T10:31:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-05T10:31:00+01:00</news:publication_date>
+    <news:title>Un minuscule Yorkshire voit un ours noir dans le jardin : sa réaction laisse ses maîtres muets</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-dans-un-jardin-6b06a7c86bd05.jpg</image:loc>
+    <image:caption>Un chien dans un jardin</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205376/cela-peut-sauver-plusieurs-vies-a-15-mois-ce-petit-chat-accomplit-un-geste-heroique</loc>
+  <lastmod>2026-12-05T08:34:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-05T08:34:00+01:00</news:publication_date>
+    <news:title>« Cela peut sauver plusieurs vies » : à 15 mois, ce petit chat accomplit un geste héroïque</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chat-dans-une-couverture-6b07f5e377790.jpg</image:loc>
+    <image:caption>un chat dans une couverture</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
+  <lastmod>2026-12-05T07:01:58+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
+    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
+    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
+  <lastmod>2026-12-05T07:01:57+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
+    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
+    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/205309/il-a-perdu-12-kilos-en-quatre-mois-un-chien-attache-a-un-poteau-retrouve-enfin-lespoir</loc>
   <lastmod>2026-12-04T16:55:00+01:00</lastmod>
   <news:news>
@@ -70,34 +126,6 @@
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/labrador-et-sapin-de-noel-6b05677c2ee91.jpg</image:loc>
     <image:caption>Labrador et sapin de Noël</image:caption>
   </image:image>
-  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
-  <lastmod>2026-12-04T07:01:55+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
-    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
-    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
-  <lastmod>2026-12-04T07:01:55+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
-    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
-    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
-  </image:image>
   <loc>https://wamiz.com/actu/205280/la-police-trouve-un-chiot-de-5-semaines-dans-un-sac-poubelle-et-remonte-jusqua-sa-famille</loc>
   <lastmod>2026-12-04T06:53:00+01:00</lastmod>
   <news:news>
@@ -111,33 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chiot-jete-dans-une-poubelle-6b0551d2a5f3d.jpg</image:loc>
     <image:caption>Un chiot jeté dans une poubelle</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205282/ce-teckel-de-19-ans-doit-etre-euthanasie-les-sauveteurs-ont-une-nouvelle-proposition-pour-lui-video</loc>
-  <lastmod>2026-12-03T18:04:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-03T18:04:00+01:00</news:publication_date>
-    <news:title>Ce Teckel de 19 ans doit être euthanasié : les sauveteurs ont une nouvelle proposition pour lui</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/bear-le-chien-6b055e0db3575.jpg</image:loc>
-    <image:caption>Bear le chien&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205279/le-refuge-recoit-un-signalement-inquietant-pour-une-famille-de-chiens-abandonnes-le-pire-sest-deja-produit-video</loc>
-  <lastmod>2026-12-03T15:51:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-03T15:51:00+01:00</news:publication_date>
-    <news:title>Le refuge reçoit un signalement inquiétant pour une famille de chiens abandonnés : le pire s'est déjà produit (vidéo) </news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/une-famille-de-chiens-abandonnes-6b05516aaef6e.jpg</image:loc>
-    <image:caption>Une famille de chiens abandonnés&amp;nbsp;</image:caption>
   </image:image>
 </data>
