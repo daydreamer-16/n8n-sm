@@ -1,5 +1,61 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/205312/une-petite-fille-tombe-dans-la-piscine-et-se-noie-ce-chiot-de-5-mois-nhesite-pas-une-seconde-video</loc>
+  <lastmod>2026-12-06T10:45:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-06T10:45:00+01:00</news:publication_date>
+    <news:title>Une petite fille tombe dans la piscine et se noie : ce chiot de 5 mois n’hésite pas une seconde (vidéo) </news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/petite-fille-dans-la-piscine-6b06a8bc2ba8f.jpg</image:loc>
+    <image:caption>Petite fille dans la piscine&amp;nbsp;</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205336/de-deux-portees-a-une-seule-bande-le-parcours-touchant-de-cinq-chatons-siamois-vers-ladoption</loc>
+  <lastmod>2026-12-06T08:46:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-06T08:46:00+01:00</news:publication_date>
+    <news:title>De deux portées à une seule bande : le parcours touchant de cinq chatons siamois vers l’adoption</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chatons-siamois-6b06e7cbb9dbb.png</image:loc>
+    <image:caption>Chatons siamois</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
+  <lastmod>2026-12-06T07:02:15+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
+    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
+    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
+  <lastmod>2026-12-06T07:02:14+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
+    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
+    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/205310/une-visite-dans-une-decharge-mene-aux-retrouvailles-inesperees-entre-un-chien-et-sa-famille</loc>
   <lastmod>2026-12-05T18:06:00+01:00</lastmod>
   <news:news>
@@ -70,34 +126,6 @@
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chat-dans-une-couverture-6b07f5e377790.jpg</image:loc>
     <image:caption>un chat dans une couverture</image:caption>
   </image:image>
-  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
-  <lastmod>2026-12-05T07:01:58+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
-    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
-    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
-  <lastmod>2026-12-05T07:01:57+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
-    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
-    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
-  </image:image>
   <loc>https://wamiz.com/actu/205309/il-a-perdu-12-kilos-en-quatre-mois-un-chien-attache-a-un-poteau-retrouve-enfin-lespoir</loc>
   <lastmod>2026-12-04T16:55:00+01:00</lastmod>
   <news:news>
@@ -111,33 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-dans-un-panier-6b06a6d5ccad8.jpg</image:loc>
     <image:caption>un chien dans un panier</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205284/il-demande-sa-petite-amie-en-mariage-son-chien-intervient-et-rien-ne-se-passe-comme-prevu</loc>
-  <lastmod>2026-12-04T14:26:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-04T14:26:00+01:00</news:publication_date>
-    <news:title> Il demande sa petite amie en mariage : son chien intervient et rien ne se passe comme prévu </news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/demande-en-mariage-6b056a16232ec.png</image:loc>
-    <image:caption>Demande en mariage</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205700/relais-durgence-garde-animale-une-prise-en-charge-durgence-et-sans-frais-pour-votre-chien-ou-chat</loc>
-  <lastmod>2026-12-04T14:18:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-04T14:18:00+01:00</news:publication_date>
-    <news:title>Relais d’Urgence Garde Animale : une prise en charge d’urgence et sans frais pour votre chien ou chat </news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/relais-d-urgence-garde-animale-6b116cd8cd4f1.jpg</image:loc>
-    <image:caption>Relais d'urgence garde animale</image:caption>
   </image:image>
 </data>
