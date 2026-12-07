@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/205450/sans-nouvelles-de-leur-chien-vise-par-une-rancon-ils-font-une-decouverte-inesperee-a-20-km</loc>
+  <lastmod>2026-12-07T18:03:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-07T18:03:00+01:00</news:publication_date>
+    <news:title>Sans nouvelles de leur chien visé par une rançon : ils font une découverte inespérée à 20 km</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-dans-la-nature-6b0947be944db.jpg</image:loc>
+    <image:caption>un chien dans la nature</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205451/ce-chat-est-coince-sous-le-grille-dun-egout-les-pompiers-doivent-intervenir-en-urgence-video</loc>
+  <lastmod>2026-12-07T15:03:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-07T15:03:00+01:00</news:publication_date>
+    <news:title>Ce chat est coincé sous la grille d'un égout : les pompiers doivent intervenir en urgence (vidéo) </news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/grille-d-un-egout-6b094a56c99ee.jpg</image:loc>
+    <image:caption>Grille d'un egout</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/205449/ce-chat-a-toujours-lair-contrarie-pourtant-il-suffit-dun-evenement-pour-le-faire-changer-davis</loc>
   <lastmod>2026-12-07T12:05:00+01:00</lastmod>
   <news:news>
@@ -111,33 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chat-abandonne-dans-une-boite-en-carton-6b07f9a44b422.jpg</image:loc>
     <image:caption>Un chat abandonné dans une boite en carton</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205373/lastuce-insolite-dune-proprietaire-de-chats-pour-proteger-son-sapin-de-noel-fait-le-buzz</loc>
-  <lastmod>2026-12-06T13:07:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-06T13:07:00+01:00</news:publication_date>
-    <news:title>L’astuce insolite d’une propriétaire de chats pour protéger son sapin de Noël fait le buzz</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/une-femme-veut-preserver-son-sapin-de-noel-6b06f6e547252.png</image:loc>
-    <image:caption>Une femme veut préserver son sapin de Noël</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205312/une-petite-fille-tombe-dans-la-piscine-et-se-noie-ce-chiot-de-5-mois-nhesite-pas-une-seconde-video</loc>
-  <lastmod>2026-12-06T10:45:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-06T10:45:00+01:00</news:publication_date>
-    <news:title>Une petite fille tombe dans la piscine et se noie : ce chiot de 5 mois n’hésite pas une seconde (vidéo) </news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/petite-fille-dans-la-piscine-6b06a8bc2ba8f.jpg</image:loc>
-    <image:caption>Petite fille dans la piscine&amp;nbsp;</image:caption>
   </image:image>
 </data>
