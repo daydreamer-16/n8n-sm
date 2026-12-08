@@ -1,5 +1,75 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/205465/lemerveillement-dune-chienne-adoptee-face-a-ses-toutes-premieres-illuminations-de-noel-emeut-les-internautes</loc>
+  <lastmod>2026-12-08T11:59:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-08T11:59:00+01:00</news:publication_date>
+    <news:title>L’émerveillement d’une chienne adoptée face à ses toutes premières illuminations de Noël émeut les internautes</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chienne-et-illumination-de-noel-6b09613f9043a.png</image:loc>
+    <image:caption>Chienne et illumination de noël</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205380/elle-sauve-un-chiot-coince-dans-un-tunnel-quelques-secondes-plus-tard-son-sosie-pointe-le-bout-de-sa-truffe</loc>
+  <lastmod>2026-12-08T10:02:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-08T10:02:00+01:00</news:publication_date>
+    <news:title>Elle sauve un chiot coincé dans un tunnel : quelques secondes plus tard son sosie pointe le bout de sa truffe </news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chiot-dans-un-tunnel-6b07fe589bd50.jpg</image:loc>
+    <image:caption>Un chiot dans un tunnel&amp;nbsp;</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205379/ce-chien-a-une-particularite-qui-le-distingue-des-autres-il-en-fait-une-force-pour-realiser-son-plus-grand-reve-video</loc>
+  <lastmod>2026-12-08T07:18:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-08T07:18:00+01:00</news:publication_date>
+    <news:title>Abandonné lors d'un déménagement, un chien au regard unique garde sa joie de vivre et espère une famille</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/hey-dude-le-chien-6b07fb6d4357b.jpg</image:loc>
+    <image:caption>Hey Dude le chien&amp;nbsp;</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
+  <lastmod>2026-12-08T07:01:55+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
+    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
+    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
+  <lastmod>2026-12-08T07:01:54+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
+    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
+    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/205450/sans-nouvelles-de-leur-chien-vise-par-une-rancon-ils-font-une-decouverte-inesperee-a-20-km</loc>
   <lastmod>2026-12-07T18:03:00+01:00</lastmod>
   <news:news>
@@ -69,75 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chaton-coince-dans-un-moteur-6b0817a3f2a3e.png</image:loc>
     <image:caption>Chaton coincé dans un moteur</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
-  <lastmod>2026-12-07T07:01:59+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
-    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
-    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/chiens/conseil/cholesterol-chez-chien-symptomes-causes-traitement-15318.html</loc>
-  <lastmod>2026-12-07T07:01:59+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2019-06-11T16:00:00+02:00</news:publication_date>
-    <news:title>Le cholestérol chez le chien : symptômes, causes et traitement</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/cholesterol-chien-fb-5cffab35a08ca.jpg</image:loc>
-    <image:caption>chien qui a du cholesterol</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
-  <lastmod>2026-12-07T07:01:58+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
-    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
-    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205375/un-promeneur-refuse-de-quitter-la-plage-avec-son-chien-pendant-la-maree-quelques-heures-plus-tard-la-mer-les-engloutit-video</loc>
-  <lastmod>2026-12-06T18:35:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-06T18:35:00+01:00</news:publication_date>
-    <news:title>Un promeneur refuse de quitter la plage avec son chien pendant la marée : quelques heures plus tard, la mer les engloutit (vidéo)</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-promeneur-et-son-chien-6b07ed2e5ba7a.jpg</image:loc>
-    <image:caption>Un promeneur et son chien&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205378/une-infirmiere-trouve-une-boite-dans-un-buisson-accompagnee-dun-mot-attention-bebe-sauvage-a-linterieur</loc>
-  <lastmod>2026-12-06T15:35:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-06T15:35:00+01:00</news:publication_date>
-    <news:title>Une infirmière trouve une boîte dans un buisson, accompagnée d'un mot : "Attention, bébé sauvage à l'intérieur"</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chat-abandonne-dans-une-boite-en-carton-6b07f9a44b422.jpg</image:loc>
-    <image:caption>Un chat abandonné dans une boite en carton</image:caption>
   </image:image>
 </data>
