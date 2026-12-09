@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/205496/il-pense-retirer-de-largent-son-coeur-manque-un-battement-devant-lamas-de-poils-qui-sort-du-distributeur</loc>
+  <lastmod>2026-12-09T17:20:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-09T17:20:00+01:00</news:publication_date>
+    <news:title>Il pense retirer de l'argent : son cœur manque un battement devant l'amas de poils qui sort du distributeur </news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/distributeur-de-billets-6b0d37116ecf3.jpg</image:loc>
+    <image:caption>Distributeur de billets&amp;nbsp;</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205500/vous-lappelez-et-il-bouge-a-peine-loreille-des-scientifiques-ont-perce-le-secret-de-votre-chat</loc>
+  <lastmod>2026-12-09T14:30:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-09T14:30:00+01:00</news:publication_date>
+    <news:title>Vous l'appelez et il bouge à peine l'oreille : des scientifiques ont percé le secret de votre chat</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chat-qui-dort-6b0d3e4eb2ec2.jpg</image:loc>
+    <image:caption>un chat qui dort</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/205526/pour-agacer-mon-ex-mari-elle-offre-19-000-euros-a-des-chats-et-declenche-un-elan-de-generosite</loc>
   <lastmod>2026-12-09T11:35:00+01:00</lastmod>
   <news:news>
@@ -111,33 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chiot-berger-australien-6b093b520a9f9.jpg</image:loc>
     <image:caption>Chiot Berger Australien&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205465/lemerveillement-dune-chienne-adoptee-face-a-ses-toutes-premieres-illuminations-de-noel-emeut-les-internautes</loc>
-  <lastmod>2026-12-08T11:59:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-08T11:59:00+01:00</news:publication_date>
-    <news:title>L’émerveillement d’une chienne adoptée face à ses toutes premières illuminations de Noël émeut les internautes</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chienne-et-illumination-de-noel-6b09613f9043a.png</image:loc>
-    <image:caption>Chienne et illumination de noël</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205380/elle-sauve-un-chiot-coince-dans-un-tunnel-quelques-secondes-plus-tard-son-sosie-pointe-le-bout-de-sa-truffe</loc>
-  <lastmod>2026-12-08T10:02:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-08T10:02:00+01:00</news:publication_date>
-    <news:title>Elle sauve un chiot coincé dans un tunnel : quelques secondes plus tard son sosie pointe le bout de sa truffe </news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chiot-dans-un-tunnel-6b07fe589bd50.jpg</image:loc>
-    <image:caption>Un chiot dans un tunnel&amp;nbsp;</image:caption>
   </image:image>
 </data>
