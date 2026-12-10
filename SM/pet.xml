@@ -1,5 +1,61 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/205558/il-est-unique-en-son-genre-un-homme-trouve-un-chaton-avec-une-particularite-surprenante</loc>
+  <lastmod>2026-12-10T10:03:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-10T10:03:00+01:00</news:publication_date>
+    <news:title>Rejeté par sa mère, ce chaton à trois oreilles vit désormais avec quatre chats et sept perruches</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chaton-mignon-6b0d7c3c4d41a.png</image:loc>
+    <image:caption>Chaton mignon</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205498/elle-quitte-son-travail-en-urgence-pour-soigner-son-chien-la-decision-de-son-entreprise-indigne-les-juges</loc>
+  <lastmod>2026-12-10T07:34:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-10T07:34:00+01:00</news:publication_date>
+    <news:title>Elle quitte son travail en urgence pour soigner son chien : la décision de son entreprise indigne les juges</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-malade-6b0d3a2337041.jpg</image:loc>
+    <image:caption>un chien malade</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
+  <lastmod>2026-12-10T07:01:57+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
+    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
+    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
+  <lastmod>2026-12-10T07:01:57+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
+    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
+    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/205496/il-pense-retirer-de-largent-son-coeur-manque-un-battement-devant-lamas-de-poils-qui-sort-du-distributeur</loc>
   <lastmod>2026-12-09T17:20:00+01:00</lastmod>
   <news:news>
@@ -56,34 +112,6 @@
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/une-collegienne-recolte-des-bouchons-pour-les-chiens-guide-6b0d523d84626.jpg</image:loc>
     <image:caption>une collégienne récolte des bouchons pour les chiens guide</image:caption>
   </image:image>
-  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
-  <lastmod>2026-12-09T07:01:54+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
-    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
-    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
-  <lastmod>2026-12-09T07:01:54+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
-    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
-    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
-  </image:image>
   <loc>https://wamiz.com/actu/205497/le-chien-sarrete-net-sous-le-siege-dune-voiture-il-deniche-une-cache-a-1-million-deuros</loc>
   <lastmod>2026-12-09T07:01:00+01:00</lastmod>
   <news:news>
@@ -111,33 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/corgy-noel-6b17d9a523f77.png</image:loc>
     <image:caption>Un corgy a noël</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205485/un-golden-retriever-retrouve-son-humain-apres-quatre-mois-de-separation-les-retrouvailles-sont-adorables</loc>
-  <lastmod>2026-12-08T17:01:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-08T17:01:00+01:00</news:publication_date>
-    <news:title>Un Golden Retriever retrouve son humain après quatre mois de séparation : les retrouvailles sont adorables</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chien-et-ado-6b09950c7a1bc.png</image:loc>
-    <image:caption>Chien et ado</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205448/cette-cavaliere-presente-un-minuscule-chiot-a-sa-jument-197k-internautes-ont-le-souffle-coupe-video</loc>
-  <lastmod>2026-12-08T14:06:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-08T14:06:00+01:00</news:publication_date>
-    <news:title>Pour rassurer son chiot, elle le présente à sa jument au tempérament doux</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chiot-berger-australien-6b093b520a9f9.jpg</image:loc>
-    <image:caption>Chiot Berger Australien&amp;nbsp;</image:caption>
   </image:image>
 </data>
