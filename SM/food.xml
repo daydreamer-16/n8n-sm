@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://www.st-claire.eu/marmelade-oranges-ameres-macerees-comme-autrefois</loc>
+  <lastmod>2026-12-13T07:45:00+00:00</lastmod>
+  <image:image>
+    <image:loc>https://www.st-claire.eu/wp-content/uploads/2026/11/infographie-marmelade-oranges-ameres-macerees-comme-autrefois.webp</image:loc>
+  </image:image>
+  <loc>https://gourmetbag.fr/osso-bucco-dinde/</loc>
+  <lastmod>2026-12-13T06:47:16+00:00</lastmod>
   <loc>https://www.lateliergourmand.fr/salou-risques-vols-fusillades-touristes/</loc>
   <lastmod>2026-12-12T08:17:00+00:00</lastmod>
   <image:image>
@@ -28,11 +35,4 @@
   </image:image>
   <loc>https://gourmetbag.fr/trouver-lait-coco-grande-surface/</loc>
   <lastmod>2026-12-09T06:49:29+00:00</lastmod>
-  <loc>https://gourmetbag.fr/differentes-varietes-tofu/</loc>
-  <lastmod>2026-12-08T17:23:04+00:00</lastmod>
-  <loc>https://gourmetbag.fr/bali-population/</loc>
-  <lastmod>2026-12-08T10:46:10+00:00</lastmod>
-  <image:image>
-    <image:loc>https://gourmetbag.fr/wp-content/uploads/2026/11/bali-population-1.jpg</image:loc>
-  </image:image>
 </data>
