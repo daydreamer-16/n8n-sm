@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://www.st-claire.eu/gateau-de-savoie-leger-4-oeufs-fecule</loc>
+  <lastmod>2026-12-15T07:06:00+00:00</lastmod>
+  <image:image>
+    <image:loc>https://www.st-claire.eu/wp-content/uploads/2026/11/infographie-gateau-de-savoie-leger-4-oeufs-fecule.webp</image:loc>
+  </image:image>
+  <loc>https://gourmetbag.fr/terrine-poisson/</loc>
+  <lastmod>2026-12-15T06:48:11+00:00</lastmod>
   <loc>https://www.lateliergourmand.fr/fruits-a-eviter-grossesse-papaye-verte-ananas-raisin-verite/</loc>
   <lastmod>2026-12-14T07:32:00+00:00</lastmod>
   <image:image>
@@ -28,11 +35,4 @@
   </image:image>
   <loc>https://gourmetbag.fr/cuisse-poulet-four/</loc>
   <lastmod>2026-12-11T06:50:50+00:00</lastmod>
-  <loc>https://www.lateliergourmand.fr/cookies-moelleux-peu-sucres-cacahuete-compote/</loc>
-  <lastmod>2026-12-10T08:48:00+00:00</lastmod>
-  <image:image>
-    <image:loc>https://www.lateliergourmand.fr/wp-content/uploads/2026/11/infographie-cookies-moelleux-peu-sucres-cacahuete-compote.webp</image:loc>
-  </image:image>
-  <loc>https://gourmetbag.fr/fruit-dragon/</loc>
-  <lastmod>2026-12-10T06:47:41+00:00</lastmod>
 </data>
