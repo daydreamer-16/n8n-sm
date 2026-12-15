@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://www.roadstr.fr/blog/articles/quel-camion-location-choisir-dimension-volume/</loc>
+  <lastmod>2026-12-15T15:49:32+01:00</lastmod>
+  <image:image>
+    <image:loc>https://www.roadstr.fr/blog/wp-content/uploads/2026/12/image-1024x474.png</image:loc>
+    <image:loc>https://www.roadstr.fr/blog/wp-content/uploads/2026/12/pexels-31573459.jpeg</image:loc>
+  </image:image>
   <loc>https://www.auto-mechanic-info.com/occasion-recente-quel-moteur-peugeot-eviter-pour-une-3008-ou-une-5008-familiale/</loc>
   <lastmod>2026-12-13T07:09:07+00:00</lastmod>
   <image:image>
@@ -54,10 +60,5 @@
   <image:image>
     <image:loc>https://www.jvoiture.fr/wp-content/uploads/agence-location-voiture-angers-maine-et-loire-fr-scaled.webp</image:loc>
     <image:loc>https://www.jvoiture.fr/wp-content/uploads/location-suv-contrat-vallee-loire-maine-et-loire-fr-scaled.webp</image:loc>
-  </image:image>
-  <loc>https://www.etoilecollections.fr/mercedes-sl-controler-la-corrosion-avant-une-restauration-couteuse/</loc>
-  <lastmod>2026-12-10T08:03:42+00:00</lastmod>
-  <image:image>
-    <image:loc>https://www.etoilecollections.fr/wp-content/uploads/2026/12/pexels-photo-19375453-1.jpeg</image:loc>
   </image:image>
 </data>
