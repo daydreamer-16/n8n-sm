@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/205719/il-y-a-un-chat-sous-le-camion-un-enfant-stoppe-le-trafic-dune-autoroute-devant-125m-de-personnes-choquees-video</loc>
+  <lastmod>2026-12-16T17:02:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-16T17:02:00+01:00</news:publication_date>
+    <news:title>« Il y a un chat sous le camion ! » : un enfant stoppe le trafic d'une autoroute devant 12,5M de personnes choquées </news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/camion-sur-autoroute-6b167849f39ae.jpg</image:loc>
+    <image:caption>Camion sur autoroute</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205722/enfermes-dans-un-carton-scotche-et-jetes-dun-pont-sept-chiots-sont-recueillis-par-un-agriculteur</loc>
+  <lastmod>2026-12-16T14:34:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-16T14:34:00+01:00</news:publication_date>
+    <news:title>Enfermés dans un carton scotché et jetés d'un pont, sept chiots sont recueillis par un agriculteur</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-carton-avec-des-chiots-abandonnes-6b167ef06da0a.jpg</image:loc>
+    <image:caption>Un carton avec des chiots abandonnés</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/205723/au-japon-la-celebre-ile-aux-chats-ne-compte-plus-que-trois-habitants-pour-veiller-sur-ses-cinquante-felins-ages</loc>
   <lastmod>2026-12-16T12:05:00+01:00</lastmod>
   <news:news>
@@ -111,33 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/en-2027-les-noms-des-chiens-doivent-commencer-par-c-6b1fbd958e1b4.jpg</image:loc>
     <image:caption>En 2027, les noms des chiens doivent commencer par C</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205708/pourquoi-la-queue-de-votre-chat-fremit-elle-quand-il-vous-voit</loc>
-  <lastmod>2026-12-15T12:44:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-15T12:44:00+01:00</news:publication_date>
-    <news:title>Pourquoi la queue de votre chat frémit-elle quand il vous voit ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/queue-chat-6b129ac95112b.png</image:loc>
-    <image:caption>Queue chat</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205706/un-incendie-se-declare-dans-la-maison-dune-chanteuse-sa-chienne-lui-sauve-la-vie</loc>
-  <lastmod>2026-12-15T09:56:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-15T09:56:00+01:00</news:publication_date>
-    <news:title>Un incendie se déclare dans la maison d’une chanteuse : sa chienne lui sauve la vie </news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/une-chienne-a-sauve-la-vie-de-sa-famille-6b1289cfc0885.png</image:loc>
-    <image:caption>Une chienne a sauvé la vie de sa famille</image:caption>
   </image:image>
 </data>
