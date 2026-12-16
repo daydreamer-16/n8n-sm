@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.sciencedaily.com/releases/2026/12/261215010427.htm</loc>
+    <lastmod>2026-12-16T04:25:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.sciencedaily.com/releases/2026/12/261211205622.htm</loc>
+    <lastmod>2026-12-16T03:15:28.000Z</lastmod>
+  </url>
+  <url>
     <loc>https://www.yogajournal.com/practice/how-to-do-sarvangasana/</loc>
     <lastmod>2026-12-15T20:33:33.000Z</lastmod>
   </url>
@@ -31,13 +39,5 @@
   <url>
     <loc>https://www.yogajournal.com/practice/sun-salutation-yoga-practice/</loc>
     <lastmod>2026-12-14T17:47:27.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.sciencedaily.com/releases/2026/12/261214013832.htm</loc>
-    <lastmod>2026-12-14T13:19:35.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.sciencedaily.com/releases/2026/12/261211205623.htm</loc>
-    <lastmod>2026-12-14T13:10:00.000Z</lastmod>
   </url>
 </urlset>
