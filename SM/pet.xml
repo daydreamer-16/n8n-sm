@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/205760/emmene-par-erreur-par-une-automobiliste-un-chat-mascotte-retrouve-sa-librairie-sain-et-sauf-des-le-lendemain</loc>
+  <lastmod>2026-12-17T17:05:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-17T17:05:00+01:00</news:publication_date>
+    <news:title>Emmené par erreur par une automobiliste, un chat mascotte retrouve sa librairie sain et sauf dès le lendemain</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chat-devant-une-librairie-6b168d4b2288d.jpg</image:loc>
+    <image:caption>un chat devant une librairie</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205737/autorites-interviennent-chez-couple-retraites-elles-decouvrent-depasse-imagination</loc>
+  <lastmod>2026-12-17T14:37:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-17T14:37:00+01:00</news:publication_date>
+    <news:title>Alertés par leurs voisins, des agents découvrent 32 chats entassés dans l'appartement de deux retraités</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/altbau-treppenhaus-mit-wohnungstuer-6b1688cf7f899.jpg</image:loc>
+    <image:caption>Cage d'escalier d'un immeuble ancien avec porte d'entrée</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/205718/ce-chien-abandonne-sous-la-pluie-erre-dans-un-quartier-les-voisins-lui-laisse-un-petit-cadeau-qui-va-changer-son-avenir-video</loc>
   <lastmod>2026-12-17T11:42:00+01:00</lastmod>
   <news:news>
@@ -111,33 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-carton-avec-des-chiots-abandonnes-6b167ef06da0a.jpg</image:loc>
     <image:caption>Un carton avec des chiots abandonnés</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205723/au-japon-la-celebre-ile-aux-chats-ne-compte-plus-que-trois-habitants-pour-veiller-sur-ses-cinquante-felins-ages</loc>
-  <lastmod>2026-12-16T12:05:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-16T12:05:00+01:00</news:publication_date>
-    <news:title>Au Japon, la célèbre île aux chats ne compte plus que trois habitants pour veiller sur ses cinquante félins âgés</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/des-chats-seniors-sur-une-ile-au-japon-6b168112d5da6.jpg</image:loc>
-    <image:caption>Des chats seniors sur une ile au Japon</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205724/apres-13-ans-dabsence-ce-chat-disparu-retrouve-sa-famille-grace-a-une-simple-visite-chez-le-veterinaire</loc>
-  <lastmod>2026-12-16T09:44:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-16T09:44:00+01:00</news:publication_date>
-    <news:title>Après 13 ans d'absence, ce chat disparu retrouve sa famille grâce à une simple visite chez le vétérinaire</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chat-dans-un-panier-6b1681da07480.jpg</image:loc>
-    <image:caption>un chat dans un panier</image:caption>
   </image:image>
 </data>
