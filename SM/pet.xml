@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/205853/sauve-dune-maigreur-extreme-un-chien-senior-est-pret-pour-une-nouvelle-vie-en-irlande</loc>
+  <lastmod>2026-12-18T16:21:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-18T16:21:00+01:00</news:publication_date>
+    <news:title>Sauvé d'une maigreur extrême , un chien senior est prêt pour une nouvelle vie en Irlande</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chien-mignon-6b16c2f3e6170.png</image:loc>
+    <image:caption>Chien mignon&amp;nbsp;</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205852/deux-chiens-inseparables-dun-refuge-adoptes-ensemble-la-belle-histoire-de-maka-et-tonka</loc>
+  <lastmod>2026-12-18T13:47:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-18T13:47:00+01:00</news:publication_date>
+    <news:title>Deux chiens inséparables d'un refuge adoptés ensemble : la belle histoire de Maka et Tonka</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chiens-a-adopter-6b16bba76aab4.png</image:loc>
+    <image:caption>Ces deux chiens sont devenus les meilleurs amis du monde</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/205858/leur-chat-disparait-mysterieusement-a-leur-domicile-12-ans-plus-tard-ils-recoivent-un-coup-de-fil-improbable-video</loc>
   <lastmod>2026-12-18T11:48:00+01:00</lastmod>
   <news:news>
@@ -111,33 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chien-errant-6b166ffa6c8ab.jpg</image:loc>
     <image:caption>Chien errant&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/chiens/conseils/206115/noms-de-chien-en-c-pour-2027-plus-de-200-idees-de-prenoms-pour-votre-chiot-male-ou-femelle</loc>
-  <lastmod>2026-12-17T11:20:08+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-15T14:34:00+01:00</news:publication_date>
-    <news:title>Noms de chien en C pour 2027 : plus de 200 idées de prénoms pour votre chiot mâle ou femelle</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/en-2027-les-noms-des-chiens-doivent-commencer-par-c-6b1fbd958e1b4.jpg</image:loc>
-    <image:caption>En 2027, les noms des chiens doivent commencer par C</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205720/le-personnel-dun-refuge-trouve-un-bouledogue-paralyse-sur-le-pas-de-sa-porte</loc>
-  <lastmod>2026-12-17T09:34:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-17T09:34:00+01:00</news:publication_date>
-    <news:title>Le personnel d'un refuge trouve un Bouledogue paralysé sur le pas de sa porte</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-bouledogue-abandonne-devant-un-refuge-6b167a586bf0b.jpg</image:loc>
-    <image:caption>un Bouledogue abandonné devant un refuge</image:caption>
   </image:image>
 </data>
