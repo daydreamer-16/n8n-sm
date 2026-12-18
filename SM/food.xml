@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://www.lateliergourmand.fr/preparer-chou-rouge/</loc>
+  <lastmod>2026-12-18T08:46:00+00:00</lastmod>
+  <image:image>
+    <image:loc>https://www.lateliergourmand.fr/wp-content/uploads/2026/12/infographie-preparer-chou-rouge.webp</image:loc>
+  </image:image>
+  <loc>https://gourmetbag.fr/rayon-trouver-levure-boulangere/</loc>
+  <lastmod>2026-12-18T06:59:14+00:00</lastmod>
   <loc>https://gourmetbag.fr/aspirateur-eau-poussiere-avec-ou-sans-sac/</loc>
   <lastmod>2026-12-17T08:00:00+00:00</lastmod>
   <loc>https://www.st-claire.eu/visiter-fort-boyard-croisieres-points-de-vue-ouverture</loc>
@@ -24,12 +31,5 @@
   <lastmod>2026-12-15T07:06:00+00:00</lastmod>
   <image:image>
     <image:loc>https://www.st-claire.eu/wp-content/uploads/2026/11/infographie-gateau-de-savoie-leger-4-oeufs-fecule.webp</image:loc>
-  </image:image>
-  <loc>https://gourmetbag.fr/terrine-poisson/</loc>
-  <lastmod>2026-12-15T06:48:11+00:00</lastmod>
-  <loc>https://www.lateliergourmand.fr/fruits-a-eviter-grossesse-papaye-verte-ananas-raisin-verite/</loc>
-  <lastmod>2026-12-14T07:32:00+00:00</lastmod>
-  <image:image>
-    <image:loc>https://www.lateliergourmand.fr/wp-content/uploads/2026/11/infographie-fruits-a-eviter-grossesse-papaye-verte-ananas-raisin-verite.webp</image:loc>
   </image:image>
 </data>
