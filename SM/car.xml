@@ -1,5 +1,16 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://www.jvoiture.fr/les-vraies-raisons-pour-lesquelles-les-groupes-changent-de-prestataire/</loc>
+  <lastmod>2026-12-18T13:30:05+00:00</lastmod>
+  <image:image>
+    <image:loc>https://www.jvoiture.fr/wp-content/uploads/227608.jpg</image:loc>
+    <image:loc>https://www.jvoiture.fr/wp-content/uploads/227609.jpg</image:loc>
+  </image:image>
+  <loc>https://www.auto-moto-pneu.net/trois-idees-fausses-qui-retardent-le-changement-dune-prise-de-remorque/</loc>
+  <lastmod>2026-12-18T11:01:24+00:00</lastmod>
+  <image:image>
+    <image:loc>https://www.auto-moto-pneu.net/wp-content/uploads/Trois_id_es_fausses_qui_retardent_le_changement_d_une_prise_de_remorque-scaled.webp</image:loc>
+  </image:image>
   <loc>https://www.auto-moto-pneu.net/comparatifs-assurances-auto-limites-comparateur/</loc>
   <lastmod>2026-12-17T19:03:46+00:00</lastmod>
   <image:image>
@@ -39,12 +50,6 @@
     <image:loc>https://www.jvoiture.fr/wp-content/uploads/trois-roues-a-deux-roues-avant-incline-dans-un-virage-urbain-2-scaled.webp</image:loc>
     <image:loc>https://www.jvoiture.fr/wp-content/uploads/carte-grise-et-documents-dun-trois-roues-poses-sur-un-etabli-3-scaled.webp</image:loc>
   </image:image>
-  <loc>https://www.roadstr.fr/blog/articles/quel-camion-location-choisir-dimension-volume/</loc>
-  <lastmod>2026-12-15T15:49:32+01:00</lastmod>
-  <image:image>
-    <image:loc>https://www.roadstr.fr/blog/wp-content/uploads/2026/12/image-1024x474.png</image:loc>
-    <image:loc>https://www.roadstr.fr/blog/wp-content/uploads/2026/12/pexels-31573459.jpeg</image:loc>
-  </image:image>
   <loc>https://www.auto-mechanic-info.com/occasion-recente-quel-moteur-peugeot-eviter-pour-une-3008-ou-une-5008-familiale/</loc>
   <lastmod>2026-12-13T07:09:07+00:00</lastmod>
   <image:image>
@@ -56,11 +61,5 @@
   <image:image>
     <image:loc>https://www.jvoiture.fr/wp-content/uploads/moto-naked-ville-trottoir-urbain-fr-scaled.webp</image:loc>
     <image:loc>https://www.jvoiture.fr/wp-content/uploads/moto-adventure-touring-route-montagne-panorama-fr-scaled.webp</image:loc>
-  </image:image>
-  <loc>https://www.auto-mechanic-info.com/comment-choisir-la-bonne-assurance-auto-selon-son-profil-de-conducteur/</loc>
-  <lastmod>2026-12-11T09:10:46+00:00</lastmod>
-  <image:image>
-    <image:loc>https://www.auto-mechanic-info.com/wp-content/uploads/comment-choisir-la-bonne-assurance-auto-selon-son-profil-de-conducteur-scaled.jpg</image:loc>
-    <image:loc>https://www.auto-mechanic-info.com/wp-content/uploads/un-homme-presente-une-voiture-dessinee-pour-interpreter-le-concept-dassurance-auto-scaled.jpg</image:loc>
   </image:image>
 </data>
