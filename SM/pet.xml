@@ -1,5 +1,47 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/205885/une-chatte-noire-donne-naissance-a-sept-chatons-argentes-dont-aucun-ne-gardera-sa-couleur</loc>
+  <lastmod>2026-12-19T18:29:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-19T18:29:00+01:00</news:publication_date>
+    <news:title>Une chatte noire donne naissance à sept chatons argentés dont aucun ne gardera sa couleur</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chatte-et-ses-bebes-6b1806fcf2a69.png</image:loc>
+    <image:caption>Chatte et ses bébés</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205863/une-femme-ramene-son-chiot-au-refuge-car-elle-navait-pas-compris-quil-allait-grandir</loc>
+  <lastmod>2026-12-19T16:03:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-19T16:03:00+01:00</news:publication_date>
+    <news:title>Une femme ramène son chiot au refuge car elle n'avait pas compris qu'il allait grandir</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chiot-abandonne-au-refuge-6b17d45c41806.jpg</image:loc>
+    <image:caption>Un chiot abandonné au refuge</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205862/elle-pensait-jeter-sa-poubelle-et-se-retrouve-nez-a-museau-face-au-plus-gros-dilemme-de-sa-vie</loc>
+  <lastmod>2026-12-19T13:37:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-19T13:37:00+01:00</news:publication_date>
+    <news:title>Une femme allergique aux chats repère une chatte dans un sac près des poubelles et fait tout pour la sauver</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/sac-de-transport-de-chat-6b17ca4d908a1.jpg</image:loc>
+    <image:caption>Sac de transport de chat&amp;nbsp;</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/205860/ce-chien-est-porte-disparu-dans-les-montagnes-apres-30h-de-recherche-la-technologie-lui-sauve-la-vie</loc>
   <lastmod>2026-12-19T10:47:00+01:00</lastmod>
   <news:news>
@@ -97,47 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/juniper-la-chatte-6b17c02b4c39d.jpg</image:loc>
     <image:caption>Juniper la chatte&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205859/quelque-chose-git-fosse-ouvrier-regarde-plus-pres-fait-decouverte-impensable</loc>
-  <lastmod>2026-12-18T09:48:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-18T09:48:00+01:00</news:publication_date>
-    <news:title>Un ouvrier regarde dans un fossé et fait une découverte impensable</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/strassengraben-in-bayern-6b17c440cb3a6.jpg</image:loc>
-    <image:caption>Fossé au bord d'une route en Bavière, en Allemagne</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205844/ce-petit-chiot-recueilli-le-matin-a-la-mairie-trouve-une-famille-aimante-en-seulement-3-heures</loc>
-  <lastmod>2026-12-18T06:56:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-18T06:56:00+01:00</news:publication_date>
-    <news:title>Ce petit chiot recueilli le matin à la mairie trouve une famille aimante en seulement 3 heures</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chiot-sous-des-couvertures-6b16b8d08b189.jpg</image:loc>
-    <image:caption>un chiot sous des couvertures</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205760/emmene-par-erreur-par-une-automobiliste-un-chat-mascotte-retrouve-sa-librairie-sain-et-sauf-des-le-lendemain</loc>
-  <lastmod>2026-12-17T17:05:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-17T17:05:00+01:00</news:publication_date>
-    <news:title>Emmené par erreur par une automobiliste, un chat mascotte retrouve sa librairie sain et sauf dès le lendemain</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chat-devant-une-librairie-6b168d4b2288d.jpg</image:loc>
-    <image:caption>un chat devant une librairie</image:caption>
   </image:image>
 </data>
