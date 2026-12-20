@@ -1,5 +1,61 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/205916/les-proprietaires-de-chiens-passent-souvent-a-cote-des-signes-de-stress-chez-le-veterinaire</loc>
+  <lastmod>2026-12-20T11:04:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-20T11:04:00+01:00</news:publication_date>
+    <news:title>Les propriétaires de chiens passent souvent à côté des signes de stress chez le vétérinaire</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-chez-le-veterinaire-6b191ccb871e5.jpg</image:loc>
+    <image:caption>un chien chez le vétérinaire</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205905/une-chatte-errante-ayant-mis-bas-dans-un-abri-de-jardin-choisie-comme-egerie-dune-campagne-de-noel</loc>
+  <lastmod>2026-12-20T08:44:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-20T08:44:00+01:00</news:publication_date>
+    <news:title>Une chatte errante ayant mis bas dans un abri de jardin choisie comme égérie d'une campagne de Noël</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/une-petite-chatte-nommee-kim-6b180b1e0a066.png</image:loc>
+    <image:caption>Une petite chatte nommée Kim</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
+  <lastmod>2026-12-20T07:01:56+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
+    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
+    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
+  <lastmod>2026-12-20T07:01:56+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
+    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
+    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/205885/une-chatte-noire-donne-naissance-a-sept-chatons-argentes-dont-aucun-ne-gardera-sa-couleur</loc>
   <lastmod>2026-12-19T18:29:00+01:00</lastmod>
   <news:news>
@@ -70,34 +126,6 @@
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-avec-le-pere-noel-6b17c7a9e79da.jpg</image:loc>
     <image:caption>Un chien avec le Père-Noël</image:caption>
   </image:image>
-  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
-  <lastmod>2026-12-19T07:01:55+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
-    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
-    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
-  <lastmod>2026-12-19T07:01:55+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
-    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
-    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
-  </image:image>
   <loc>https://wamiz.com/actu/205853/sauve-dune-maigreur-extreme-un-chien-senior-est-pret-pour-une-nouvelle-vie-en-irlande</loc>
   <lastmod>2026-12-18T16:21:00+01:00</lastmod>
   <news:news>
@@ -111,33 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chien-mignon-6b16c2f3e6170.png</image:loc>
     <image:caption>Chien mignon&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205852/deux-chiens-inseparables-dun-refuge-adoptes-ensemble-la-belle-histoire-de-maka-et-tonka</loc>
-  <lastmod>2026-12-18T13:47:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-18T13:47:00+01:00</news:publication_date>
-    <news:title>Deux chiens inséparables d'un refuge adoptés ensemble : la belle histoire de Maka et Tonka</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chiens-a-adopter-6b16bba76aab4.png</image:loc>
-    <image:caption>Ces deux chiens sont devenus les meilleurs amis du monde</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205858/leur-chat-disparait-mysterieusement-a-leur-domicile-12-ans-plus-tard-ils-recoivent-un-coup-de-fil-improbable-video</loc>
-  <lastmod>2026-12-18T11:48:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-18T11:48:00+01:00</news:publication_date>
-    <news:title>Recueillie sous un autre nom par des inconnus, une chatte disparue depuis 12 ans retrouve sa famille</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/juniper-la-chatte-6b17c02b4c39d.jpg</image:loc>
-    <image:caption>Juniper la chatte&amp;nbsp;</image:caption>
   </image:image>
 </data>
