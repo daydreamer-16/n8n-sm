@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://www.st-claire.eu/aliments-riches-en-fibres-classement-objectif</loc>
+  <lastmod>2026-12-20T07:48:00+00:00</lastmod>
+  <image:image>
+    <image:loc>https://www.st-claire.eu/wp-content/uploads/2026/12/infographie-aliments-riches-en-fibres-classement-objectif.webp</image:loc>
+  </image:image>
   <loc>https://www.lateliergourmand.fr/preparer-chou-rouge/</loc>
   <lastmod>2026-12-18T08:46:00+00:00</lastmod>
   <image:image>
@@ -27,9 +32,4 @@
   <lastmod>2026-12-15T15:25:52+00:00</lastmod>
   <loc>https://gourmetbag.fr/l-ukraine-dela-cliches-cinq-aspects-meconnus/</loc>
   <lastmod>2026-12-15T15:25:40+00:00</lastmod>
-  <loc>https://www.st-claire.eu/gateau-de-savoie-leger-4-oeufs-fecule</loc>
-  <lastmod>2026-12-15T07:06:00+00:00</lastmod>
-  <image:image>
-    <image:loc>https://www.st-claire.eu/wp-content/uploads/2026/11/infographie-gateau-de-savoie-leger-4-oeufs-fecule.webp</image:loc>
-  </image:image>
 </data>
