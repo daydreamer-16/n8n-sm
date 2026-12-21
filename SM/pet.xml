@@ -1,5 +1,75 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/205943/noel-au-milieu-des-chevres-et-des-chiens-une-famille-prepare-ses-fetes-dune-maniere-inattendue</loc>
+  <lastmod>2026-12-21T09:48:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-21T09:48:00+01:00</news:publication_date>
+    <news:title>Une famille célèbre les fêtes avec ses enfants, ses chiens et ses chèvres, et sa vidéo devient virale</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/une-famille-prepare-noel-avec-ses-animaux-6b192909b0d41.png</image:loc>
+    <image:caption>Une famille prépare Noël avec ses animaux&amp;nbsp;</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205915/ce-cheval-repere-un-chat-sur-le-toit-son-geste-fascine-415k-dinternautes-video</loc>
+  <lastmod>2026-12-21T07:40:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-21T07:40:00+01:00</news:publication_date>
+    <news:title>Perché sur le toit de l’écurie, un chat reçoit la visite d’un étalon intrigué</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-cheval-et-un-chat-6b191b02137be.jpg</image:loc>
+    <image:caption>Un cheval et un chat&amp;nbsp;</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
+  <lastmod>2026-12-21T07:02:02+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
+    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
+    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
+  <lastmod>2026-12-21T07:02:02+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
+    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
+    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseils/184608/chiens-peuvent-manger-litchi</loc>
+  <lastmod>2026-12-21T07:02:02+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2025-01-14T15:28:00+01:00</news:publication_date>
+    <news:title>Les chiens peuvent-ils manger du litchi ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/644524ad47ec0823032591.jpg</image:loc>
+    <image:caption>Le litchi est-il interdit pour les chiens ?</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/205918/femme-passe-devant-sac-aldi-soiree-quelques-secondes-plus-tard-saisit-telephone</loc>
   <lastmod>2026-12-20T18:06:00+01:00</lastmod>
   <news:news>
@@ -69,75 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/une-petite-chatte-nommee-kim-6b180b1e0a066.png</image:loc>
     <image:caption>Une petite chatte nommée Kim</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
-  <lastmod>2026-12-20T07:01:56+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
-    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
-    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
-  <lastmod>2026-12-20T07:01:56+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
-    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
-    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205885/une-chatte-noire-donne-naissance-a-sept-chatons-argentes-dont-aucun-ne-gardera-sa-couleur</loc>
-  <lastmod>2026-12-19T18:29:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-19T18:29:00+01:00</news:publication_date>
-    <news:title>Une chatte noire donne naissance à sept chatons argentés dont aucun ne gardera sa couleur</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chatte-et-ses-bebes-6b1806fcf2a69.png</image:loc>
-    <image:caption>Chatte et ses bébés</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205863/une-femme-ramene-son-chiot-au-refuge-car-elle-navait-pas-compris-quil-allait-grandir</loc>
-  <lastmod>2026-12-19T16:03:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-19T16:03:00+01:00</news:publication_date>
-    <news:title>Une femme ramène son chiot au refuge car elle n'avait pas compris qu'il allait grandir</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chiot-abandonne-au-refuge-6b17d45c41806.jpg</image:loc>
-    <image:caption>Un chiot abandonné au refuge</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205862/elle-pensait-jeter-sa-poubelle-et-se-retrouve-nez-a-museau-face-au-plus-gros-dilemme-de-sa-vie</loc>
-  <lastmod>2026-12-19T13:37:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-19T13:37:00+01:00</news:publication_date>
-    <news:title>Une femme allergique aux chats repère une chatte dans un sac près des poubelles et fait tout pour la sauver</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/sac-de-transport-de-chat-6b17ca4d908a1.jpg</image:loc>
-    <image:caption>Sac de transport de chat&amp;nbsp;</image:caption>
   </image:image>
 </data>
