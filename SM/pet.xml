@@ -1,5 +1,47 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/205973/en-hypothermie-dans-un-buisson-une-femme-de-95-ans-doit-son-sauvetage-au-flair-dun-chien-policier</loc>
+  <lastmod>2026-12-21T17:04:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-21T17:04:00+01:00</news:publication_date>
+    <news:title>En hypothermie dans un buisson, une femme de 95 ans doit son sauvetage au flair d'un chien policier</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-policier-devant-un-buisson-6b1a69432217a.jpg</image:loc>
+    <image:caption>un chien policier devant un buisson</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205971/en-plein-road-trip-des-voyageurs-decouvrent-lhorreur-en-bord-de-route-ils-stoppent-tout-pour-offrir-une-seconde-chance-video</loc>
+  <lastmod>2026-12-21T15:18:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-21T15:18:00+01:00</news:publication_date>
+    <news:title>En voyage en Sicile, un couple trouve un chien maigre et seul, couché sur un carton au bord de la route</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-van-de-road-trip-6b1a67dc8b515.jpg</image:loc>
+    <image:caption>Un van de road trip&amp;nbsp;</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/205970/ce-chien-refuse-de-poser-une-patte-sur-le-gazon-artificiel-27m-de-personnes-explosent-de-rire-video</loc>
+  <lastmod>2026-12-21T12:33:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-21T12:33:00+01:00</news:publication_date>
+    <news:title>Vu 37,8 millions de fois, un Maltipoo fait le tour d'un parc sur le béton pour éviter le gazon artificiel</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/frodo-le-chien-6b1a6011af72e.jpg</image:loc>
+    <image:caption>Frodo le chien&amp;nbsp;</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/205943/noel-au-milieu-des-chevres-et-des-chiens-une-famille-prepare-ses-fetes-dune-maniere-inattendue</loc>
   <lastmod>2026-12-21T09:48:00+01:00</lastmod>
   <news:news>
@@ -97,47 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/luca-le-goldendoodle-6b191f2c44ee1.jpg</image:loc>
     <image:caption>Luca le Goldendoodle&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205914/les-employes-du-refuge-decouvrent-une-valise-abandonnee-sous-un-buisson-un-drame-les-attend-a-linterieur-video</loc>
-  <lastmod>2026-12-20T13:07:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-20T13:07:00+01:00</news:publication_date>
-    <news:title>Un chiot errant sur le parking d’un refuge mène les sauveteurs jusqu’à une valise à roulettes abandonnée</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/valise-abandonnee-6b19155f163b9.jpg</image:loc>
-    <image:caption>Valise abandonnée&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205916/les-proprietaires-de-chiens-passent-souvent-a-cote-des-signes-de-stress-chez-le-veterinaire</loc>
-  <lastmod>2026-12-20T11:04:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-20T11:04:00+01:00</news:publication_date>
-    <news:title>Les propriétaires de chiens passent souvent à côté des signes de stress chez le vétérinaire</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-chez-le-veterinaire-6b191ccb871e5.jpg</image:loc>
-    <image:caption>un chien chez le vétérinaire</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205905/une-chatte-errante-ayant-mis-bas-dans-un-abri-de-jardin-choisie-comme-egerie-dune-campagne-de-noel</loc>
-  <lastmod>2026-12-20T08:44:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-20T08:44:00+01:00</news:publication_date>
-    <news:title>Une chatte errante ayant mis bas dans un abri de jardin choisie comme égérie d'une campagne de Noël</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/une-petite-chatte-nommee-kim-6b180b1e0a066.png</image:loc>
-    <image:caption>Une petite chatte nommée Kim</image:caption>
   </image:image>
 </data>
