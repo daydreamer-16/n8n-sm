@@ -1,11 +1,16 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
   <loc>https://www.jvoiture.fr/purge-du-liquide-de-frein-pourquoi-et-a-quelle-frequence-la-faire/</loc>
-  <lastmod>2026-12-20T16:22:28+00:00</lastmod>
+  <lastmod>2026-12-22T05:38:02+00:00</lastmod>
   <image:image>
     <image:loc>https://www.jvoiture.fr/wp-content/uploads/purge-liquide-frein-mecanicien-etrier-fr.jpg</image:loc>
     <image:loc>https://www.jvoiture.fr/wp-content/uploads/reservoir-liquide-frein-degrade-purge-fr.jpg</image:loc>
     <image:loc>https://www.jvoiture.fr/wp-content/uploads/technicienne-purge-frein-kit-vide-garage-fr.jpg</image:loc>
+  </image:image>
+  <loc>https://www.auto-moto-pneu.net/trois-idees-fausses-qui-retardent-le-changement-dune-prise-de-remorque/</loc>
+  <lastmod>2026-12-22T02:40:06+00:00</lastmod>
+  <image:image>
+    <image:loc>https://www.auto-moto-pneu.net/wp-content/uploads/Trois_id_es_fausses_qui_retardent_le_changement_d_une_prise_de_remorque-scaled.webp</image:loc>
   </image:image>
   <loc>https://www.roadstr.fr/blog/articles/assurance-auto-tous-risques-a-partir-de-quand-vaut-elle-le-coup-pour-sa-voiture/</loc>
   <lastmod>2026-12-20T11:00:28+01:00</lastmod>
@@ -48,12 +53,5 @@
   <image:image>
     <image:loc>https://www.auto-actu.org/wp-content/uploads/mecanicien-garage-grand-est-fr-scaled.webp</image:loc>
     <image:loc>https://www.auto-actu.org/wp-content/uploads/facade-garage-automobile-grand-est-fr-scaled.webp</image:loc>
-  </image:image>
-  <loc>https://www.auto-actu.org/sebastien-loeb-parcours-palmares-projets/</loc>
-  <lastmod>2026-12-10T16:02:33+00:00</lastmod>
-  <image:image>
-    <image:loc>https://www.auto-actu.org/wp-content/uploads/voiture-de-rallye-lancee-sur-une-piste-de-terre-1-scaled.webp</image:loc>
-    <image:loc>https://www.auto-actu.org/wp-content/uploads/voiture-de-rallye-en-glisse-sur-une-route-de-montagne-enneig-2-scaled.webp</image:loc>
-    <image:loc>https://www.auto-actu.org/wp-content/uploads/casque-pose-sur-une-voiture-de-rallye-dans-un-parc-dassistan-3-scaled.webp</image:loc>
   </image:image>
 </data>
