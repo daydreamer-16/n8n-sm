@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://gourmetbag.fr/epicerie-us-en-ligne-choisir-produits-americains/</loc>
+  <lastmod>2026-12-22T08:00:02+00:00</lastmod>
+  <image:image>
+    <image:loc>https://gourmetbag.fr/wp-content/uploads/2026/12/bol-de-cereales-americaines-chex-dans-du-lait.jpg</image:loc>
+  </image:image>
+  <loc>https://www.lateliergourmand.fr/cascades-sautadet-guide-pratique-acces-baignade/</loc>
+  <lastmod>2026-12-22T07:27:00+00:00</lastmod>
+  <image:image>
+    <image:loc>https://www.lateliergourmand.fr/wp-content/uploads/2026/12/infographie-cascades-sautadet-guide-pratique-acces-baignade.webp</image:loc>
+  </image:image>
   <loc>https://chefdodo.com/miel-dacacia-en-cuisine-7-idees-sucrees-salees/</loc>
   <lastmod>2026-12-21T11:39:27+01:00</lastmod>
   <image:image>
@@ -22,6 +32,11 @@
   <image:image>
     <image:loc>https://www.st-claire.eu/wp-content/uploads/2026/12/infographie-aliments-riches-en-fibres-classement-objectif.webp</image:loc>
   </image:image>
+  <loc>https://www.lateliergourmand.fr/voyage-roumanie-risques-reels-conseils-securite/</loc>
+  <lastmod>2026-12-20T07:47:00+00:00</lastmod>
+  <image:image>
+    <image:loc>https://www.lateliergourmand.fr/wp-content/uploads/2026/12/infographie-voyage-roumanie-risques-reels-conseils-securite.webp</image:loc>
+  </image:image>
   <loc>https://www.lateliergourmand.fr/preparer-chou-rouge/</loc>
   <lastmod>2026-12-18T08:46:00+00:00</lastmod>
   <image:image>
@@ -29,16 +44,4 @@
   </image:image>
   <loc>https://gourmetbag.fr/rayon-trouver-levure-boulangere/</loc>
   <lastmod>2026-12-18T06:59:14+00:00</lastmod>
-  <loc>https://mapatisserie.fr/autres/cadeau-gourmand-fait-maison/</loc>
-  <lastmod>2026-12-17T21:33:19+00:00</lastmod>
-  <image:image>
-    <image:loc>https://mapatisserie.fr/wp-content/uploads/2025/12/bredele-sables-noel-alsaciens-01.webp</image:loc>
-  </image:image>
-  <loc>https://gourmetbag.fr/aspirateur-eau-poussiere-avec-ou-sans-sac/</loc>
-  <lastmod>2026-12-17T08:00:00+00:00</lastmod>
-  <loc>https://www.st-claire.eu/visiter-fort-boyard-croisieres-points-de-vue-ouverture</loc>
-  <lastmod>2026-12-17T07:37:00+00:00</lastmod>
-  <image:image>
-    <image:loc>https://www.st-claire.eu/wp-content/uploads/2026/12/infographie-visiter-fort-boyard-croisieres-points-de-vue-ouverture.webp</image:loc>
-  </image:image>
 </data>
