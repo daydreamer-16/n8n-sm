@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/206030/en-plein-barbecue-une-famille-entend-un-plouf-et-plonge-pour-sauver-son-vieux-chien-de-16-ans</loc>
+  <lastmod>2026-12-23T16:39:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-23T16:39:00+01:00</news:publication_date>
+    <news:title>En plein barbecue, une famille entend un plouf et plonge pour sauver son vieux chien de 16 ans </news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-plonge-dans-une-piscine-6b1bb8113765e.jpg</image:loc>
+    <image:caption>Un chien plonge dans une piscine</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/206029/ils-recoivent-un-appel-pour-un-chiot-coince-dans-un-grillage-sur-place-la-mission-prend-une-toute-autre-ampleur</loc>
+  <lastmod>2026-12-23T14:08:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-23T14:08:00+01:00</news:publication_date>
+    <news:title>Des agents libèrent un chiot coincé dans un grillage et trouvent cinq autres chiots sans soins dans le jardin</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chiot-coince-dans-un-grillage-6b1bb44858eec.jpg</image:loc>
+    <image:caption>Chiot coincé dans un grillage&amp;nbsp;</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/206036/coince-depuis-4-jours-entre-deux-cascades-un-chien-retrouve-lespoir-grace-a-une-technique-speciale</loc>
   <lastmod>2026-12-23T11:41:00+01:00</lastmod>
   <news:news>
@@ -111,33 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/golden-retriever-et-bebe-6b1a7888421b5.png</image:loc>
     <image:caption>Golden Retriever et bébé</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205972/un-chat-amaigri-sinvite-a-larbre-de-noel-dune-mairie-normande-et-reste-seul-dans-la-salle-apres-la-fete</loc>
-  <lastmod>2026-12-22T10:47:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-22T10:47:00+01:00</news:publication_date>
-    <news:title>Un chat amaigri s'invite à l'arbre de Noël d'une mairie normande et reste seul dans la salle après la fête</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chat-devant-un-sapin-de-noel-6b1a67e90dccd.jpg</image:loc>
-    <image:caption>un chat devant un sapin de Noël</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205975/une-journaliste-presente-la-meteo-en-plein-direct-soudain-un-chien-bondit-et-senfuit-avec-son-micro</loc>
-  <lastmod>2026-12-22T07:22:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-22T07:22:00+01:00</news:publication_date>
-    <news:title>Une journaliste présente la météo en plein direct : soudain, un chien bondit et s'enfuit avec son micro</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-avec-un-micro-dans-la-gueule-6b1a72716811c.jpg</image:loc>
-    <image:caption>un chien avec un micro dans la gueule</image:caption>
   </image:image>
 </data>
