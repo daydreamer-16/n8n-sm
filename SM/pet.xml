@@ -1,5 +1,61 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/206032/des-sauveteurs-secourent-huit-bebes-dun-verger-puis-realisent-que-leur-mere-les-cherche</loc>
+  <lastmod>2026-12-24T10:50:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-24T10:50:00+01:00</news:publication_date>
+    <news:title>Des sauveteurs secourent huit bébés d'un verger, puis réalisent que leur mère les cherche</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/des-chiots-dans-un-parc-6b1bbd79753ad.jpg</image:loc>
+    <image:caption>Des chiots dans un parc</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/206034/des-ouvriers-entendent-des-gemissements-pres-dun-chantier-en-sapprochant-ils-decouvrent-un-chien-age</loc>
+  <lastmod>2026-12-24T07:32:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-24T07:32:00+01:00</news:publication_date>
+    <news:title>Des ouvriers entendent des gémissements près d'un chantier : en s'approchant, ils découvrent un chien âgé</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/des-ouvriers-avec-un-chien-6b1bc3d5e0f00.jpg</image:loc>
+    <image:caption>des ouvriers avec un chien</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
+  <lastmod>2026-12-24T07:02:11+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
+    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
+    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
+  <lastmod>2026-12-24T07:02:11+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
+    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
+    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/206030/en-plein-barbecue-une-famille-entend-un-plouf-et-plonge-pour-sauver-son-vieux-chien-de-16-ans</loc>
   <lastmod>2026-12-23T16:39:00+01:00</lastmod>
   <news:news>
@@ -70,34 +126,6 @@
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/marshall-chien-abandonne-6b1ab8481fe39.png</image:loc>
     <image:caption>Marshall chien abandonné</image:caption>
   </image:image>
-  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
-  <lastmod>2026-12-23T07:01:57+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
-    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
-    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
-  <lastmod>2026-12-23T07:01:56+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
-    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
-    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
-  </image:image>
   <loc>https://wamiz.com/actu/206031/une-conductrice-repere-un-chiot-sur-le-bord-de-la-route-et-repart-avec-10-chiens-dans-son-coffre-video</loc>
   <lastmod>2026-12-22T17:08:00+01:00</lastmod>
   <news:news>
@@ -111,33 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/10-chiots-dans-un-coffre-6b1bbd530be51.jpg</image:loc>
     <image:caption>10 chiots dans un coffre&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205974/un-agent-de-securite-fait-sa-ronde-de-nuit-il-repere-lintrus-au-milieu-des-bennes-a-ordures-video</loc>
-  <lastmod>2026-12-22T14:38:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-22T14:38:00+01:00</news:publication_date>
-    <news:title>Un agent de sécurité fait sa ronde de nuit : il repère l'intrus au milieu des bennes à ordures </news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/une-inspection-de-nuit-6b1a6f1d509ae.jpg</image:loc>
-    <image:caption>Une inspection de nuit&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/205983/un-bebe-arrive-a-la-maison-la-golden-retriever-de-la-famille-a-une-reaction-adorable</loc>
-  <lastmod>2026-12-22T12:32:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-22T12:32:00+01:00</news:publication_date>
-    <news:title> Un bébé arrive à la maison : la Golden retriever de la famille a une réaction adorable </news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/golden-retriever-et-bebe-6b1a7888421b5.png</image:loc>
-    <image:caption>Golden Retriever et bébé</image:caption>
   </image:image>
 </data>
