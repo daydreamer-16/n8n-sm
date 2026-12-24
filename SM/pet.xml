@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/206086/un-chien-est-retrouve-sain-et-sauf-apres-avoir-fait-la-route-avec-des-coyotes</loc>
+  <lastmod>2026-12-24T15:34:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-24T15:34:00+01:00</news:publication_date>
+    <news:title>Un chien est retrouvé sain et sauf après avoir fait la route avec des coyotes </news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chien-fugueur-6b1bfa6c70e66.png</image:loc>
+    <image:caption>Chien fugueur</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/206033/ils-donnent-un-bain-a-un-chaton-couvert-de-crasse-ils-pensent-se-tromper-de-chat-en-voyant-cette-couleur-apparaitre</loc>
+  <lastmod>2026-12-24T13:32:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-24T13:32:00+01:00</news:publication_date>
+    <news:title>Ils donnent un bain à un chaton couvert de crasse : la couleur qui apparaît surprend tout le monde </news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chaton-gris-6b1bc466ccbc2.jpg</image:loc>
+    <image:caption>Chaton gris&amp;nbsp;</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/206032/des-sauveteurs-secourent-huit-bebes-dun-verger-puis-realisent-que-leur-mere-les-cherche</loc>
   <lastmod>2026-12-24T10:50:00+01:00</lastmod>
   <news:news>
@@ -111,33 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-a-la-gare-6b1bc4ee535bf.jpg</image:loc>
     <image:caption>un chien à la gare</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/206025/un-chien-de-refuge-part-en-sortie-sa-reaction-va-faire-pleurer-sa-soigneuse</loc>
-  <lastmod>2026-12-23T07:02:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-23T07:02:00+01:00</news:publication_date>
-    <news:title>Toujours sans adoptant, un chien de refuge se plante devant le portail comme s'il guettait ses anciens maîtres</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/marshall-chien-abandonne-6b1ab8481fe39.png</image:loc>
-    <image:caption>Marshall chien abandonné</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/206031/une-conductrice-repere-un-chiot-sur-le-bord-de-la-route-et-repart-avec-10-chiens-dans-son-coffre-video</loc>
-  <lastmod>2026-12-22T17:08:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-22T17:08:00+01:00</news:publication_date>
-    <news:title>Une conductrice repère un chiot sur le bord de la route et repart avec 10 chiens dans son coffre </news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/10-chiots-dans-un-coffre-6b1bbd530be51.jpg</image:loc>
-    <image:caption>10 chiots dans un coffre&amp;nbsp;</image:caption>
   </image:image>
 </data>
