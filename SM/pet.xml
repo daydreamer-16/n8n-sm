@@ -1,5 +1,47 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/206109/un-chien-de-45-kilos-tombe-dans-une-eau-glacee-ils-affrontent-un-defi-de-taille-pour-le-sauver-video</loc>
+  <lastmod>2026-12-25T10:54:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-25T10:54:00+01:00</news:publication_date>
+    <news:title>Un policier plonge dans l'eau glaciale et guide un Bouvier Bernois de 45 kilos jusqu'à ses collègues</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/secours-dans-l-eau-6b1fab9c45881.jpg</image:loc>
+    <image:caption>Secours dans l'eau&amp;nbsp;</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
+  <lastmod>2026-12-25T07:02:07+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
+    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
+    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
+  <lastmod>2026-12-25T07:02:07+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
+    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
+    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/206086/un-chien-est-retrouve-sain-et-sauf-apres-avoir-fait-la-route-avec-des-coyotes</loc>
   <lastmod>2026-12-24T15:34:00+01:00</lastmod>
   <news:news>
@@ -56,34 +98,6 @@
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/des-ouvriers-avec-un-chien-6b1bc3d5e0f00.jpg</image:loc>
     <image:caption>des ouvriers avec un chien</image:caption>
   </image:image>
-  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
-  <lastmod>2026-12-24T07:02:11+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
-    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
-    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
-  <lastmod>2026-12-24T07:02:11+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
-    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
-    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
-  </image:image>
   <loc>https://wamiz.com/actu/206030/en-plein-barbecue-une-famille-entend-un-plouf-et-plonge-pour-sauver-son-vieux-chien-de-16-ans</loc>
   <lastmod>2026-12-23T16:39:00+01:00</lastmod>
   <news:news>
@@ -112,32 +126,9 @@
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chiot-coince-dans-un-grillage-6b1bb44858eec.jpg</image:loc>
     <image:caption>Chiot coincé dans un grillage&amp;nbsp;</image:caption>
   </image:image>
-  <loc>https://wamiz.com/actu/206036/coince-depuis-4-jours-entre-deux-cascades-un-chien-retrouve-lespoir-grace-a-une-technique-speciale</loc>
-  <lastmod>2026-12-23T11:41:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-23T11:41:00+01:00</news:publication_date>
-    <news:title>Coincé depuis 4 jours entre deux cascades : un chien retrouve l'espoir grâce à une technique spéciale</news:title>
-  </news:news>
+  <loc>https://www.peuple-animal.com/certificat-de-capacit-animaux-domestiques-bien-sentrainer/</loc>
+  <lastmod>2018-01-23T11:00:00+00:00</lastmod>
   <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-en-montagne-6b1bc59e729d2.jpg</image:loc>
-    <image:caption>un chien en montagne</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/206035/depuis-3-mois-ce-chien-attend-le-train-de-18-h-12-en-correze-et-ne-mange-quapres-le-depart-de-la-rame</loc>
-  <lastmod>2026-12-23T09:37:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-23T09:37:00+01:00</news:publication_date>
-    <news:title>Depuis 3 mois, ce chien attend le train de 18 h 12 en Corrèze et ne mange qu’après le départ de la rame</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-a-la-gare-6b1bc4ee535bf.jpg</image:loc>
-    <image:caption>un chien à la gare</image:caption>
+    <image:loc>https://www.peuple-animal.com/wp-content/uploads/2018/01/1177.800.jpg</image:loc>
   </image:image>
 </data>
