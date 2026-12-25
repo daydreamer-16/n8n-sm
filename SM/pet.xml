@@ -1,5 +1,47 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/206114/la-camera-surprend-un-homme-deposer-une-boite-devant-la-clinique-les-soignants-sont-horrifies-par-son-geste</loc>
+  <lastmod>2026-12-25T18:51:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-25T18:51:00+01:00</news:publication_date>
+    <news:title>La caméra surprend un homme en train de déposer une boîte devant la clinique : les soignants sont horrifiés par son geste </news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-abandon-devant-la-clinique-6b1fbd9857039.jpg</image:loc>
+    <image:caption>Un abandon devant la clinique&amp;nbsp;</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/206111/tombee-dun-bateau-cette-chienne-nage-9-km-et-survit-4-mois-sur-une-ile</loc>
+  <lastmod>2026-12-25T15:08:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-25T15:08:00+01:00</news:publication_date>
+    <news:title>Tombée d'un bateau, cette chienne nage 9 km et survit 4 mois sur une île</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-sur-une-ile-6b1faeab72c2c.jpg</image:loc>
+    <image:caption>un chien sur une ile</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/206112/elle-fait-la-plus-belle-des-surprises-a-sa-fille-apres-lecole-2m-de-personnes-sont-en-larmes-video</loc>
+  <lastmod>2026-12-25T13:31:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-25T13:31:00+01:00</news:publication_date>
+    <news:title>Une maman retrouve la chatte de sa fille et l'attend devant l'école avec elle pour lui faire la surprise</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/une-petite-fille-6b1fb5e00c551.jpg</image:loc>
+    <image:caption>Une petite fille&amp;nbsp;</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/206109/un-chien-de-45-kilos-tombe-dans-une-eau-glacee-ils-affrontent-un-defi-de-taille-pour-le-sauver-video</loc>
   <lastmod>2026-12-25T10:54:00+01:00</lastmod>
   <news:news>
@@ -97,38 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/des-ouvriers-avec-un-chien-6b1bc3d5e0f00.jpg</image:loc>
     <image:caption>des ouvriers avec un chien</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/206030/en-plein-barbecue-une-famille-entend-un-plouf-et-plonge-pour-sauver-son-vieux-chien-de-16-ans</loc>
-  <lastmod>2026-12-23T16:39:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-23T16:39:00+01:00</news:publication_date>
-    <news:title>En plein barbecue, une famille entend un plouf et plonge pour sauver son vieux chien de 16 ans </news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-plonge-dans-une-piscine-6b1bb8113765e.jpg</image:loc>
-    <image:caption>Un chien plonge dans une piscine</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/206029/ils-recoivent-un-appel-pour-un-chiot-coince-dans-un-grillage-sur-place-la-mission-prend-une-toute-autre-ampleur</loc>
-  <lastmod>2026-12-23T14:08:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-23T14:08:00+01:00</news:publication_date>
-    <news:title>Des agents libèrent un chiot coincé dans un grillage et trouvent cinq autres chiots sans soins dans le jardin</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chiot-coince-dans-un-grillage-6b1bb44858eec.jpg</image:loc>
-    <image:caption>Chiot coincé dans un grillage&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://www.peuple-animal.com/certificat-de-capacit-animaux-domestiques-bien-sentrainer/</loc>
-  <lastmod>2018-01-23T11:00:00+00:00</lastmod>
-  <image:image>
-    <image:loc>https://www.peuple-animal.com/wp-content/uploads/2018/01/1177.800.jpg</image:loc>
   </image:image>
 </data>
