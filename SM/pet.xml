@@ -1,5 +1,47 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/206150/maltraitance-animale-146-chiens-et-chats-entasses-les-uns-sur-les-autres-dans-un-appartement-sans-ventilation</loc>
+  <lastmod>2026-12-26T18:24:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-26T18:24:00+01:00</news:publication_date>
+    <news:title>Maltraitance animale : 146 chiens et 6 chats entassés les uns sur les autres dans un appartement sans ventilation</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chiens-entasses-6b21008bb79a7.jpg</image:loc>
+    <image:caption>Chiens entassés&amp;nbsp;</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/206158/il-passe-quatre-ans-a-apprivoiser-un-chien-errant-avant-que-lanimal-ne-decide-enfin-de-sinstaller-chez-lui</loc>
+  <lastmod>2026-12-26T16:32:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-26T16:32:00+01:00</news:publication_date>
+    <news:title>Il passe quatre ans à apprivoiser un chien errant avant que l’animal ne décide enfin de s’installer chez lui</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-decide-de-mener-sa-vie-6b21381b8232b.png</image:loc>
+    <image:caption>un chien décide de mener sa vie</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/206155/un-chat-malade-retrouve-la-sante-grace-a-lamour-de-sa-famille-daccueil</loc>
+  <lastmod>2026-12-26T13:17:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-26T13:17:00+01:00</news:publication_date>
+    <news:title>Un chat malade retrouve la santé grâce à l’amour de sa famille d’accueil </news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/boogie-chat-6b2115730fe4e.png</image:loc>
+    <image:caption>Boogie chat</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/206125/un-caddie-rempli-de-chiots-est-decouvert-dans-un-magasin-une-pancarte-fait-fondre-les-clients</loc>
   <lastmod>2026-12-26T10:44:00+01:00</lastmod>
   <news:news>
@@ -97,47 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/une-petite-fille-6b1fb5e00c551.jpg</image:loc>
     <image:caption>Une petite fille&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/206109/un-chien-de-45-kilos-tombe-dans-une-eau-glacee-ils-affrontent-un-defi-de-taille-pour-le-sauver-video</loc>
-  <lastmod>2026-12-25T10:54:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-25T10:54:00+01:00</news:publication_date>
-    <news:title>Un policier plonge dans l'eau glaciale et guide un Bouvier Bernois de 45 kilos jusqu'à ses collègues</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/secours-dans-l-eau-6b1fab9c45881.jpg</image:loc>
-    <image:caption>Secours dans l'eau&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/206086/un-chien-est-retrouve-sain-et-sauf-apres-avoir-fait-la-route-avec-des-coyotes</loc>
-  <lastmod>2026-12-24T15:34:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-24T15:34:00+01:00</news:publication_date>
-    <news:title>Un chien est retrouvé sain et sauf après avoir fait la route avec des coyotes </news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chien-fugueur-6b1bfa6c70e66.png</image:loc>
-    <image:caption>Chien fugueur</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/206033/ils-donnent-un-bain-a-un-chaton-couvert-de-crasse-ils-pensent-se-tromper-de-chat-en-voyant-cette-couleur-apparaitre</loc>
-  <lastmod>2026-12-24T13:32:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-24T13:32:00+01:00</news:publication_date>
-    <news:title>Ils donnent un bain à un chaton couvert de crasse : la couleur qui apparaît surprend tout le monde </news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chaton-gris-6b1bc466ccbc2.jpg</image:loc>
-    <image:caption>Chaton gris&amp;nbsp;</image:caption>
   </image:image>
 </data>
