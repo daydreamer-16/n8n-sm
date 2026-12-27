@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/206164/apres-toute-une-vie-dans-la-rue-ce-chien-senior-decouvre-son-premier-lit-douillet-451k-personnes-sont-pris-par-lemotion-video</loc>
+  <lastmod>2026-12-27T17:02:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-27T17:02:00+01:00</news:publication_date>
+    <news:title>Après toute une vie dans la rue, ce chien senior découvre son premier lit douillet </news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-senior-6b225fc9c62f0.jpg</image:loc>
+    <image:caption>Un chien senior&amp;nbsp;</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/206162/suite-a-une-scene-controversee-de-lodyssee-lequipe-du-film-retablit-la-verite-aucun-chiot-na-ete-mis-en-danger-video</loc>
+  <lastmod>2026-12-27T14:05:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-27T14:05:00+01:00</news:publication_date>
+    <news:title>Suite à une scène controversée de « L'Odyssée », l'équipe du film rétablit la vérité : aucun chiot n’a été mis en danger</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chiot-dans-les-bras-6b2258c3bbbb2.jpg</image:loc>
+    <image:caption>Chiot dans les bras&amp;nbsp;</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/206161/il-sauve-un-chaton-abandonne-chez-son-voisin-1-mois-plus-tard-ce-chaton-devoile-une-addiction-tres-etrange</loc>
   <lastmod>2026-12-27T11:09:00+01:00</lastmod>
   <news:news>
@@ -111,33 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/des-chiots-dans-un-caddie-6b1ff41031946.png</image:loc>
     <image:caption>Des chiots dans un caddie&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/206118/elodie-gossuin-la-perte-de-son-chien-nemo-a-declenche-son-accouchement</loc>
-  <lastmod>2026-12-26T08:39:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-26T08:39:00+01:00</news:publication_date>
-    <news:title> Élodie Gossuin : la perte de son chien Némo a déclenché son accouchement</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/patte-chien-noir-6b1fee3c8fd6e.png</image:loc>
-    <image:caption>patte chien noir</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/206114/la-camera-surprend-un-homme-deposer-une-boite-devant-la-clinique-les-soignants-sont-horrifies-par-son-geste</loc>
-  <lastmod>2026-12-25T18:51:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-25T18:51:00+01:00</news:publication_date>
-    <news:title>La caméra surprend un homme en train de déposer une boîte devant la clinique : les soignants sont horrifiés par son geste </news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-abandon-devant-la-clinique-6b1fbd9857039.jpg</image:loc>
-    <image:caption>Un abandon devant la clinique&amp;nbsp;</image:caption>
   </image:image>
 </data>
