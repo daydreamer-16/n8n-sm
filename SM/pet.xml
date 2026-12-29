@@ -1,5 +1,47 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/206178/un-voisin-repere-une-presence-sur-un-terrain-incendie-il-refuse-de-detourner-le-regard-et-appelle-de-laide-en-urgence-video</loc>
+  <lastmod>2026-12-29T18:12:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-29T18:12:00+01:00</news:publication_date>
+    <news:title>Recroquevillée sur une couverture en plein hiver, une chienne est sauvée devant une maison brûlée</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/terrain-abandonne-6b24f59bdc0b2.jpg</image:loc>
+    <image:caption>Terrain abandonné&amp;nbsp;</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/206177/ce-chien-en-famille-daccueil-recoit-du-courrier-cette-lettre-de-noel-lui-reserve-la-plus-belle-surprise-video</loc>
+  <lastmod>2026-12-29T15:08:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-29T15:08:00+01:00</news:publication_date>
+    <news:title>Ce chien en famille d'accueil reçoit du courrier : cette lettre lui réserve la plus belle surprise à Noël </news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/lettre-de-noel-6b24edd076432.jpg</image:loc>
+    <image:caption>Lettre de Noël&amp;nbsp;</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/206167/ce-chien-errant-hesite-devant-une-gamelle-sa-decision-va-bouleverser-deux-vies-video</loc>
+  <lastmod>2026-12-29T13:06:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-29T13:06:00+01:00</news:publication_date>
+    <news:title>Une femme nourrit une chienne errante et amaigrie au bord de la route, puis l’adopte et l’emmène chez elle</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/une-chienne-errante-6b239e5424fb3.jpg</image:loc>
+    <image:caption>Une chienne errante&amp;nbsp;</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/206169/les-sauveteurs-pensent-aider-une-chatte-affamee-elle-leur-revele-son-tresor-bien-cache</loc>
   <lastmod>2026-12-29T10:38:00+01:00</lastmod>
   <news:news>
@@ -97,47 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chaton-trouve-dans-une-voiture-6b23e6a552dc5.png</image:loc>
     <image:caption>Chaton trouvé dans une voiture&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/206170/un-chat-noir-sinvite-a-un-boeuf-de-noel-et-vole-la-vedette-aux-musiciens</loc>
-  <lastmod>2026-12-28T11:09:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-28T11:09:00+01:00</news:publication_date>
-    <news:title>Un chat noir s’invite à un bœuf de Noël et vole la vedette aux musiciens</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chat-pianiste-6b23c183dd8f8.png</image:loc>
-    <image:caption>Un chat pianiste&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/206156/une-portee-de-chiots-est-enfermee-pendant-9h-dans-une-glaciere-leur-survie-releve-du-miracle</loc>
-  <lastmod>2026-12-28T08:22:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-28T08:22:00+01:00</news:publication_date>
-    <news:title>Une portée de chiots est enfermée pendant 9H dans une glacière : leur survie relève du miracle </news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/une-glaciere-6b21164e3a9d9.jpg</image:loc>
-    <image:caption>Une glacière&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/chats/conseils/183243/chat-hypoallergenique-prix-conseils-dachat</loc>
-  <lastmod>2026-12-28T07:02:02+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2024-11-07T15:31:00+01:00</news:publication_date>
-    <news:title>Chat hypoallergénique : prix et conseils d'achat</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chaton-bengal-672c7f0c8a2cf.jpg</image:loc>
-    <image:caption>un chaton bengal</image:caption>
   </image:image>
 </data>
