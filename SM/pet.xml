@@ -1,5 +1,75 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/206292/perdu-lors-dun-demenagement-en-2015-ronron-le-chat-roux-retrouve-sa-maitresse-11-ans-plus-tard-grace-a-sa-puce</loc>
+  <lastmod>2026-12-30T12:03:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-30T12:03:00+01:00</news:publication_date>
+    <news:title>Perdu lors d'un déménagement en 2015, Ronron le chat roux retrouve sa maîtresse 11 ans plus tard grâce à sa puce</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chat-roux-dans-les-bras-de-son-humaine-6b2535039b804.jpg</image:loc>
+    <image:caption>un chat roux dans les bras de son humaine</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/206291/a-63-ans-il-chute-de-8-metres-pour-recuperer-son-chien-15-secouristes-se-deploient-en-urgence</loc>
+  <lastmod>2026-12-30T09:34:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-30T09:34:00+01:00</news:publication_date>
+    <news:title>À 63 ans, il chute de 8 mètres pour récupérer son chien : 15 secouristes se déploient en urgence</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-pres-d-un-point-d-eau-6b253448c0397.jpg</image:loc>
+    <image:caption>un chien près d'un point d'eau</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/206203/une-famille-ramene-leur-chaton-5-jours-apres-lavoir-adopte-cette-benevole-prend-une-decision-radicale</loc>
+  <lastmod>2026-12-30T07:16:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-30T07:16:00+01:00</news:publication_date>
+    <news:title>Rendue au refuge 5 jours après son adoption, une chatte est adoptée 3 jours plus tard par sa famille d’accueil</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chaton-dans-un-sac-6b24fbce5be8f.jpg</image:loc>
+    <image:caption>Chaton dans un sac&amp;nbsp;</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
+  <lastmod>2026-12-30T07:01:55+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
+    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
+    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
+  <lastmod>2026-12-30T07:01:55+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
+    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
+    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/206178/un-voisin-repere-une-presence-sur-un-terrain-incendie-il-refuse-de-detourner-le-regard-et-appelle-de-laide-en-urgence-video</loc>
   <lastmod>2026-12-29T18:12:00+01:00</lastmod>
   <news:news>
@@ -69,75 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/deux-soeurs-pitbulls-6b23f3db61a13.png</image:loc>
     <image:caption>deux soeurs pitbulls</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
-  <lastmod>2026-12-29T07:01:58+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
-    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
-    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
-  <lastmod>2026-12-29T07:01:57+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
-    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
-    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/206168/la-petite-soeur-de-ce-chien-tombe-dans-un-jacuzzi-15m-dinternautes-sont-fascines-par-son-geste-heroique-video</loc>
-  <lastmod>2026-12-28T18:07:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-28T18:07:00+01:00</news:publication_date>
-    <news:title>Un chien voit sa « petite sœur » piégée dans un jacuzzi et multiplie les tentatives pour la sortir de l’eau</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-jacuzzi-6b23a3d138a6d.jpg</image:loc>
-    <image:caption>Un jacuzzi&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/206144/nes-dans-les-hautes-herbes-cinq-chatons-roux-survivent-et-trouvent-refuge-au-chaud</loc>
-  <lastmod>2026-12-28T15:40:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-28T15:40:00+01:00</news:publication_date>
-    <news:title>Nés dans les hautes herbes, cinq chatons roux survivent et trouvent refuge au chaud</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chatons-roux-6b1fff230e88c.png</image:loc>
-    <image:caption>Chatons roux&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/206173/un-chaton-trouve-refuge-dans-une-voiture-juste-avant-une-tempete-a-los-angeles</loc>
-  <lastmod>2026-12-28T13:34:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-28T13:34:00+01:00</news:publication_date>
-    <news:title>Un chaton trouve refuge dans une voiture juste avant une tempête à Los Angeles</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chaton-trouve-dans-une-voiture-6b23e6a552dc5.png</image:loc>
-    <image:caption>Chaton trouvé dans une voiture&amp;nbsp;</image:caption>
   </image:image>
 </data>
