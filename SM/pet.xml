@@ -1,5 +1,61 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/206313/un-benevole-tombe-sur-la-photo-dun-sac-de-croquettes-pres-dune-benne-et-comprend-quil-renferme-dix-chiots</loc>
+  <lastmod>2026-12-31T10:38:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-31T10:38:00+01:00</news:publication_date>
+    <news:title>Un bénévole tombe sur la photo d'un sac de croquettes près d'une benne et comprend qu'il renferme dix chiots</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/des-poubelles-en-exterieur-6b28fb97376c3.jpg</image:loc>
+    <image:caption>Des poubelles en extérieur</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/206314/une-chatte-est-trouvee-dans-une-ecole-sa-puce-electronique-revele-son-histoire</loc>
+  <lastmod>2026-12-31T07:51:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-31T07:51:00+01:00</news:publication_date>
+    <news:title>Une chatte est trouvée dans une école : sa puce électronique révèle son histoire </news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chatte-trouvee-dans-une-ecole-6b28fc08b13f7.png</image:loc>
+    <image:caption>Chatte trouvée dans une école</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
+  <lastmod>2026-12-31T07:01:57+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
+    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
+    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
+  <lastmod>2026-12-31T07:01:57+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
+    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
+    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/206315/sept-chiots-abandonnes-sous-la-pluie-les-habitants-organisent-une-chaine-de-solidarite-pour-les-sauver-video</loc>
   <lastmod>2026-12-30T17:35:00+01:00</lastmod>
   <news:news>
@@ -70,34 +126,6 @@
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chaton-dans-un-sac-6b24fbce5be8f.jpg</image:loc>
     <image:caption>Chaton dans un sac&amp;nbsp;</image:caption>
   </image:image>
-  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
-  <lastmod>2026-12-30T07:01:55+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
-    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
-    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
-  <lastmod>2026-12-30T07:01:55+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
-    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
-    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
-  </image:image>
   <loc>https://wamiz.com/actu/206178/un-voisin-repere-une-presence-sur-un-terrain-incendie-il-refuse-de-detourner-le-regard-et-appelle-de-laide-en-urgence-video</loc>
   <lastmod>2026-12-29T18:12:00+01:00</lastmod>
   <news:news>
@@ -111,33 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/terrain-abandonne-6b24f59bdc0b2.jpg</image:loc>
     <image:caption>Terrain abandonné&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/206177/ce-chien-en-famille-daccueil-recoit-du-courrier-cette-lettre-de-noel-lui-reserve-la-plus-belle-surprise-video</loc>
-  <lastmod>2026-12-29T15:08:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-29T15:08:00+01:00</news:publication_date>
-    <news:title>Ce chien en famille d'accueil reçoit du courrier : cette lettre lui réserve la plus belle surprise à Noël </news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/lettre-de-noel-6b24edd076432.jpg</image:loc>
-    <image:caption>Lettre de Noël&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/206167/ce-chien-errant-hesite-devant-une-gamelle-sa-decision-va-bouleverser-deux-vies-video</loc>
-  <lastmod>2026-12-29T13:06:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-29T13:06:00+01:00</news:publication_date>
-    <news:title>Une femme nourrit une chienne errante et amaigrie au bord de la route, puis l’adopte et l’emmène chez elle</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/une-chienne-errante-6b239e5424fb3.jpg</image:loc>
-    <image:caption>Une chienne errante&amp;nbsp;</image:caption>
   </image:image>
 </data>
