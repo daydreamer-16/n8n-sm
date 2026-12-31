@@ -1,5 +1,47 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/182971/filme-deux-chiots-handicap-internautes-subjugues-curiosite-genetique</loc>
+  <lastmod>2026-12-31T17:56:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-31T17:56:00+01:00</news:publication_date>
+    <news:title>Il filme deux chiots qui ont le même handicap : les internautes sont subjugués par cette curiosité génétique</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/captures-de-la-video-des-deux-chiots-671b64d01a2b4.jpg</image:loc>
+    <image:caption>Ces deux chiots sont frères et atteints de la même condition</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/206311/un-chien-de-refuge-demande-une-famille-au-pere-noel-une-internaute-repond-je-le-prends-sous-la-video</loc>
+  <lastmod>2026-12-31T15:34:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-31T15:34:00+01:00</news:publication_date>
+    <news:title>Un chien de refuge demande une famille au père Noël : une internaute répond « Je le prends » sous la vidéo</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-blanc-qui-cherche-une-famille-6b28e4d022203.jpg</image:loc>
+    <image:caption>un chien blanc qui cherche une famille</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/206316/il-rentre-du-travail-et-decouvre-le-cadeau-qui-lui-fait-perdre-tous-ses-moyens-video</loc>
+  <lastmod>2026-12-31T12:32:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2026-12-31T12:32:00+01:00</news:publication_date>
+    <news:title>En rentrant du travail, un homme découvre un chiot dans l'entrée : sa femme a exaucé son plus grand rêve</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/entree-de-maison-6b2902fb170a2.jpg</image:loc>
+    <image:caption>Entrée de maison&amp;nbsp;</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/206313/un-benevole-tombe-sur-la-photo-dun-sac-de-croquettes-pres-dune-benne-et-comprend-quil-renferme-dix-chiots</loc>
   <lastmod>2026-12-31T10:38:00+01:00</lastmod>
   <news:news>
@@ -97,47 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chat-roux-dans-les-bras-de-son-humaine-6b2535039b804.jpg</image:loc>
     <image:caption>un chat roux dans les bras de son humaine</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/206291/a-63-ans-il-chute-de-8-metres-pour-recuperer-son-chien-15-secouristes-se-deploient-en-urgence</loc>
-  <lastmod>2026-12-30T09:34:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-30T09:34:00+01:00</news:publication_date>
-    <news:title>À 63 ans, il chute de 8 mètres pour récupérer son chien : 15 secouristes se déploient en urgence</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-pres-d-un-point-d-eau-6b253448c0397.jpg</image:loc>
-    <image:caption>un chien près d'un point d'eau</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/206203/une-famille-ramene-leur-chaton-5-jours-apres-lavoir-adopte-cette-benevole-prend-une-decision-radicale</loc>
-  <lastmod>2026-12-30T07:16:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-30T07:16:00+01:00</news:publication_date>
-    <news:title>Rendue au refuge 5 jours après son adoption, une chatte est adoptée 3 jours plus tard par sa famille d’accueil</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chaton-dans-un-sac-6b24fbce5be8f.jpg</image:loc>
-    <image:caption>Chaton dans un sac&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/206178/un-voisin-repere-une-presence-sur-un-terrain-incendie-il-refuse-de-detourner-le-regard-et-appelle-de-laide-en-urgence-video</loc>
-  <lastmod>2026-12-29T18:12:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-29T18:12:00+01:00</news:publication_date>
-    <news:title>Recroquevillée sur une couverture en plein hiver, une chienne est sauvée devant une maison brûlée</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/terrain-abandonne-6b24f59bdc0b2.jpg</image:loc>
-    <image:caption>Terrain abandonné&amp;nbsp;</image:caption>
   </image:image>
 </data>
