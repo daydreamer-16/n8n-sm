@@ -1,5 +1,47 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/177902/retrouve-5-ans-disparition-lhistoire-chat-rappelle-limportance-puce-electronique</loc>
+  <lastmod>2027-01-01T10:40:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2027-01-01T10:40:00+01:00</news:publication_date>
+    <news:title>Retrouvé 5 ans après sa disparition, l'histoire de ce chat rappelle l'importance de la puce électronique</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/le-chat-perdu-dans-une-cage-de-transport-662614a9e1617.jpg</image:loc>
+    <image:caption>Ce chat a été retrouvé 5 ans après sa disparition</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
+  <lastmod>2027-01-01T07:01:55+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
+    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
+    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
+  <lastmod>2027-01-01T07:01:55+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
+    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
+    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/182971/filme-deux-chiots-handicap-internautes-subjugues-curiosite-genetique</loc>
   <lastmod>2026-12-31T17:56:00+01:00</lastmod>
   <news:news>
@@ -70,34 +112,6 @@
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/chatte-trouvee-dans-une-ecole-6b28fc08b13f7.png</image:loc>
     <image:caption>Chatte trouvée dans une école</image:caption>
   </image:image>
-  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
-  <lastmod>2026-12-31T07:01:57+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
-    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
-    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
-  <lastmod>2026-12-31T07:01:57+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
-    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
-    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
-  </image:image>
   <loc>https://wamiz.com/actu/206315/sept-chiots-abandonnes-sous-la-pluie-les-habitants-organisent-une-chaine-de-solidarite-pour-les-sauver-video</loc>
   <lastmod>2026-12-30T17:35:00+01:00</lastmod>
   <news:news>
@@ -125,19 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/une-patte-devant-des-bijoux-de-noel-6b28e8350d68c.jpg</image:loc>
     <image:caption>Une patte devant des bijoux de noel</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/206292/perdu-lors-dun-demenagement-en-2015-ronron-le-chat-roux-retrouve-sa-maitresse-11-ans-plus-tard-grace-a-sa-puce</loc>
-  <lastmod>2026-12-30T12:03:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-30T12:03:00+01:00</news:publication_date>
-    <news:title>Perdu lors d'un déménagement en 2015, Ronron le chat roux retrouve sa maîtresse 11 ans plus tard grâce à sa puce</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chat-roux-dans-les-bras-de-son-humaine-6b2535039b804.jpg</image:loc>
-    <image:caption>un chat roux dans les bras de son humaine</image:caption>
   </image:image>
 </data>
