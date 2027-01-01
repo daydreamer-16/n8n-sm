@@ -1,7 +1,14 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://www.jvoiture.fr/meilleurs-suv-hybrides-sans-recharge/</loc>
+  <lastmod>2027-01-01T07:44:17+00:00</lastmod>
+  <image:image>
+    <image:loc>https://www.jvoiture.fr/wp-content/uploads/suv-compact-familial-sur-une-route-de-campagne-au-coucher-du-1.webp</image:loc>
+    <image:loc>https://www.jvoiture.fr/wp-content/uploads/tableau-de-bord-dune-voiture-hybride-affichant-le-flux-dener-2.webp</image:loc>
+    <image:loc>https://www.jvoiture.fr/wp-content/uploads/coffre-dun-suv-familial-charge-de-bagages-et-dune-poussette-3.webp</image:loc>
+  </image:image>
   <loc>https://www.planete-auto.fr/les-audi-des-annees-2000/</loc>
-  <lastmod>2026-12-29T22:28:33+00:00</lastmod>
+  <lastmod>2027-01-01T00:52:25+00:00</lastmod>
   <image:image>
     <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/12/audi-des-annees-2000.webp</image:loc>
     <image:loc>https://www.planete-auto.fr/wp-content/uploads/2026/12/Audi-A2.webp</image:loc>
@@ -78,11 +85,5 @@
   <image:image>
     <image:loc>https://www.roadstr.fr/blog/wp-content/uploads/2026/12/1a00703b214f7d15493b71c8da21db73_html_baae1932.jpg</image:loc>
     <image:loc>https://www.roadstr.fr/blog/wp-content/uploads/2026/12/1a00703b214f7d15493b71c8da21db73_html_24ae6c0f-1.jpg</image:loc>
-  </image:image>
-  <loc>https://www.roadstr.fr/blog/articles/quel-camion-location-choisir-dimension-volume/</loc>
-  <lastmod>2026-12-15T15:49:32+01:00</lastmod>
-  <image:image>
-    <image:loc>https://www.roadstr.fr/blog/wp-content/uploads/2026/12/image-1024x474.png</image:loc>
-    <image:loc>https://www.roadstr.fr/blog/wp-content/uploads/2026/12/pexels-31573459.jpeg</image:loc>
   </image:image>
 </data>
