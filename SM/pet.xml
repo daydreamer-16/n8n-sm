@@ -1,5 +1,61 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <data>
+  <loc>https://wamiz.com/actu/206378/repere-dans-le-soupirail-dun-hopital-apres-un-mois-dans-les-egouts-ce-chat-roux-de-10-ans-retrouve-sa-famille</loc>
+  <lastmod>2027-01-02T11:06:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2027-01-02T11:06:00+01:00</news:publication_date>
+    <news:title>Repéré dans le soupirail d'un hôpital après un mois dans les égouts, ce chat roux de 10 ans retrouve sa famille</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chat-roux-devant-un-soupirail-d-hopital-6b29297e43896.jpg</image:loc>
+    <image:caption>un chat roux devant un soupirail d'hôpital</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/actu/206377/mon-coeur-sest-dechire-il-promene-sa-chienne-a-7-h-et-apercoit-un-chien-attache-a-une-poubelle</loc>
+  <lastmod>2027-01-02T08:37:00+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2027-01-02T08:37:00+01:00</news:publication_date>
+    <news:title>« Mon cœur s'est déchiré » : il promène sa chienne à 7 h et aperçoit un chien attaché à une poubelle</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-devant-des-poubelles-6b2928f5531ce.jpg</image:loc>
+    <image:caption>un chien devant des poubelles</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
+  <lastmod>2027-01-02T07:01:59+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
+    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
+    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
+  </image:image>
+  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
+  <lastmod>2027-01-02T07:01:59+01:00</lastmod>
+  <news:news>
+    <news:publication>
+      <news:name>Wamiz</news:name>
+      <news:language>fr-FR</news:language>
+    </news:publication>
+    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
+    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
+  </news:news>
+  <image:image>
+    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
+    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
+  </image:image>
   <loc>https://wamiz.com/actu/184111/chiens-refuge-choisissent-jouets-noel-impossible-regarder-video-bout</loc>
   <lastmod>2027-01-01T17:36:00+01:00</lastmod>
   <news:news>
@@ -56,34 +112,6 @@
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/le-chat-perdu-dans-une-cage-de-transport-662614a9e1617.jpg</image:loc>
     <image:caption>Ce chat a été retrouvé 5 ans après sa disparition</image:caption>
   </image:image>
-  <loc>https://wamiz.com/chiens/conseil/habiller-chien-hiver-bonne-mauvaise-idee-mettre-manteau-proteger-froid-12211.html</loc>
-  <lastmod>2027-01-01T07:01:55+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2019-12-02T15:31:00+01:00</news:publication_date>
-    <news:title>Faut-il mettre un manteau à son chien pour le protéger du froid en hiver ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-qui-porte-un-manteau-65c4b4d6c03ef.jpg</image:loc>
-    <image:caption>Le manteau est-il un indispensable pour les chiens en hiver ?</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/chiens/conseils/179020/mon-chien-peut-il-manger-du-kiwi</loc>
-  <lastmod>2027-01-01T07:01:55+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2024-06-05T15:16:00+02:00</news:publication_date>
-    <news:title>Mon chien peut-il manger du kiwi ?</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/633d7a23bd95f484053690.png</image:loc>
-    <image:caption>Peut-on donner des kiwis à un chiot ?&amp;nbsp;</image:caption>
-  </image:image>
   <loc>https://wamiz.com/actu/182971/filme-deux-chiots-handicap-internautes-subjugues-curiosite-genetique</loc>
   <lastmod>2026-12-31T17:56:00+01:00</lastmod>
   <news:news>
@@ -111,33 +139,5 @@
   <image:image>
     <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/un-chien-blanc-qui-cherche-une-famille-6b28e4d022203.jpg</image:loc>
     <image:caption>un chien blanc qui cherche une famille</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/206316/il-rentre-du-travail-et-decouvre-le-cadeau-qui-lui-fait-perdre-tous-ses-moyens-video</loc>
-  <lastmod>2026-12-31T12:32:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-31T12:32:00+01:00</news:publication_date>
-    <news:title>En rentrant du travail, un homme découvre un chiot dans l'entrée : sa femme a exaucé son plus grand rêve</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/entree-de-maison-6b2902fb170a2.jpg</image:loc>
-    <image:caption>Entrée de maison&amp;nbsp;</image:caption>
-  </image:image>
-  <loc>https://wamiz.com/actu/206313/un-benevole-tombe-sur-la-photo-dun-sac-de-croquettes-pres-dune-benne-et-comprend-quil-renferme-dix-chiots</loc>
-  <lastmod>2026-12-31T10:38:00+01:00</lastmod>
-  <news:news>
-    <news:publication>
-      <news:name>Wamiz</news:name>
-      <news:language>fr-FR</news:language>
-    </news:publication>
-    <news:publication_date>2026-12-31T10:38:00+01:00</news:publication_date>
-    <news:title>Un bénévole tombe sur la photo d'un sac de croquettes près d'une benne et comprend qu'il renferme dix chiots</news:title>
-  </news:news>
-  <image:image>
-    <image:loc>https://cdn.wamiz.fr/cdn-cgi/image/format=auto,quality=80,width=1200,height=675,fit=cover/article/main-picture/des-poubelles-en-exterieur-6b28fb97376c3.jpg</image:loc>
-    <image:caption>Des poubelles en extérieur</image:caption>
   </image:image>
 </data>
